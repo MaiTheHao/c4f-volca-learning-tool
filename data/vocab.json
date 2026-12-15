@@ -1,0 +1,3423 @@
+{
+  "meta": {
+    "version": 1,
+    "source": "legacy/index.html",
+    "migratedAt": "2026-12-11T10:25:44.290Z",
+    "count": 99,
+    "updatedAt": "2026-12-15T07:41:28.833Z"
+  },
+  "words": [
+    {
+      "id": 1,
+      "word": "obtain",
+      "pos": "verb",
+      "sub": "obtainable /əbˈteɪnəbl/ (adj); obtainment /əbˈteɪnmənt/ (n)",
+      "ipa": "/əbˈteɪn/",
+      "meaning": "đạt được; có được",
+      "example": "You need to obtain a student visa before you move abroad.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 5,
+        "due": 1797368400000,
+        "introducedAt": 1796985257140,
+        "lastReviewed": 1796989540310,
+        "reps": 6,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985257140,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985651524,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985781777,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989336737,
+            "rating": 4,
+            "interval": 2
+          },
+          {
+            "timestamp": 1796989445466,
+            "rating": 4,
+            "interval": 3
+          },
+          {
+            "timestamp": 1796989540310,
+            "rating": 4,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "word": "alternative",
+      "pos": "noun,adj",
+      "sub": "= option /ˈɑːpʃn/ (n); alternatively /ɔːlˈtɜːrnətɪvli/ (adv)",
+      "ipa": "/ɔːlˈtɜːrnətɪv/",
+      "meaning": "sự lựa chọn thay thế; khác, thay thế",
+      "example": "If you can't find a flat near the university, an alternative is to share a house.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797282000000,
+        "introducedAt": 1796985258260,
+        "lastReviewed": 1796989553992,
+        "reps": 5,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 10,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985258260,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985513962,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989347926,
+            "rating": 4,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989479571,
+            "rating": 3,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989553992,
+            "rating": 2,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "word": "personal circumstance",
+      "pos": "noun",
+      "sub": "circumstance /ˈsɜːrkəmstæns/ (n): hoàn cảnh, tình huống",
+      "ipa": "/ˈpɜːrsənl ˈsɜːrkəmstæns/",
+      "meaning": "hoàn cảnh cá nhân",
+      "example": "Because of my personal circumstances, I chose to study in my home city.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797282000000,
+        "introducedAt": 1796985527251,
+        "lastReviewed": 1796989555508,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 10,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985527251,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989353483,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989462284,
+            "rating": 3,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989555508,
+            "rating": 2,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "word": "financial issue",
+      "pos": "noun",
+      "sub": "= money problem; financially /faɪˈnænʃəli/ (adv)",
+      "ipa": "/faɪˈnænʃl ˈɪʃuː/",
+      "meaning": "vấn đề tài chính",
+      "example": "Financial issues are one reason many students struggle abroad.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 7,
+        "due": 1797541200000,
+        "introducedAt": 1796985531937,
+        "lastReviewed": 1796989557094,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985531937,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989359080,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989464941,
+            "rating": 4,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989557094,
+            "rating": 4,
+            "interval": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "word": "nationality",
+      "pos": "noun",
+      "sub": "national /ˈnæʃnəl/ (adj); nationalize /ˈnæʃnəlaɪz/ (v)",
+      "ipa": "/ˌnæʃəˈnæləti/",
+      "meaning": "quốc tịch; dân tộc",
+      "example": "Students of many different nationalities joined my class.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.65,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1796985189806,
+        "lastReviewed": 1797146532577,
+        "reps": 6,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985189806,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985634212,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989373821,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989487482,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989583078,
+            "rating": 4,
+            "interval": 2
+          },
+          {
+            "timestamp": 1797146532577,
+            "rating": 3,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "word": "reject",
+      "pos": "verb",
+      "sub": "rejection /rɪˈdʒekʃn/ (n); ≠ accept /əkˈsept/ (v)",
+      "ipa": "/rɪˈdʒekt/",
+      "meaning": "từ chối; loại bỏ, không chấp nhận",
+      "example": "Some newcomers reject local customs because they find them strange.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 7,
+        "due": 1797541200000,
+        "introducedAt": 1796985194721,
+        "lastReviewed": 1796989558372,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985194721,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989362013,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989466472,
+            "rating": 4,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989558372,
+            "rating": 4,
+            "interval": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "word": "adjust",
+      "pos": "verb",
+      "sub": "adjustment /əˈdʒʌstmənt/ (n); adjust to sth: thích nghi với",
+      "ipa": "/əˈdʒʌst/",
+      "meaning": "điều chỉnh; thích nghi",
+      "example": "It took me a month to adjust to the new timetable.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 7,
+        "due": 1797541200000,
+        "introducedAt": 1796985197782,
+        "lastReviewed": 1796989565213,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985197782,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989364024,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989467849,
+            "rating": 4,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989565213,
+            "rating": 4,
+            "interval": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "word": "reorientation",
+      "pos": "noun",
+      "sub": "reorient /ˌriːˈɔːrient/ (v); disorientation /dɪsˌɔːriənˈteɪʃn/ (n)",
+      "ipa": "/ˌriːˌɔːriənˈteɪʃn/",
+      "meaning": "sự định hướng lại",
+      "example": "Moving abroad often brings disorientation, followed by reorientation.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.8,
+        "interval": 7,
+        "due": 1797541200000,
+        "introducedAt": 1796985208555,
+        "lastReviewed": 1796989599025,
+        "reps": 5,
+        "lapses": 0,
+        "streak": 5,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985208555,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985644809,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989437645,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989522210,
+            "rating": 4,
+            "interval": 7
+          },
+          {
+            "timestamp": 1796989599025,
+            "rating": 3,
+            "interval": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "word": "custom",
+      "pos": "noun",
+      "sub": "customary /ˈkʌstəməri/ (adj); customer /ˈkʌstəmər/ (n): khách hàng",
+      "ipa": "/ˈkʌstəm/",
+      "meaning": "phong tục, tập quán; thói quen",
+      "example": "In Japan, taking off your shoes indoors is a local custom.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.65,
+        "interval": 5,
+        "due": 1797541200000,
+        "introducedAt": 1796985219899,
+        "lastReviewed": 1797146550379,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985219899,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985624267,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985775706,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989381782,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989494023,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989584913,
+            "rating": 4,
+            "interval": 2
+          },
+          {
+            "timestamp": 1797146550379,
+            "rating": 3,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "word": "culture shock",
+      "pos": "noun",
+      "sub": "get/have culture shock; homesickness (n): nỗi nhớ nhà",
+      "ipa": "/ˈkʌltʃər ʃɑːk/",
+      "meaning": "sốc văn hóa",
+      "example": "I had culture shock in my first week because everything felt different.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 9,
+        "due": 1797714000000,
+        "introducedAt": 1796985534699,
+        "lastReviewed": 1796989579188,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985534699,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989366293,
+            "rating": 4,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989469398,
+            "rating": 4,
+            "interval": 7
+          },
+          {
+            "timestamp": 1796989579188,
+            "rating": 4,
+            "interval": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "word": "discomfort",
+      "pos": "noun",
+      "sub": "uncomfortable /ʌnˈkʌmftəbl/ (adj); ≠ comfort /ˈkʌmfərt/ (n)",
+      "ipa": "/dɪsˈkʌmfərt/",
+      "meaning": "sự khó chịu, không thoải mái",
+      "example": "I felt some discomfort when I had to speak English to strangers.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.9499999999999997,
+        "interval": 10,
+        "due": 1797800400000,
+        "introducedAt": 1796985538492,
+        "lastReviewed": 1796989581398,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985538492,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989367959,
+            "rating": 4,
+            "interval": 6
+          },
+          {
+            "timestamp": 1796989481663,
+            "rating": 4,
+            "interval": 8
+          },
+          {
+            "timestamp": 1796989581398,
+            "rating": 4,
+            "interval": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "word": "give rise to sth",
+      "pos": "phrase",
+      "sub": "= cause /kɔːz/ (v), lead to; give rise to + noun",
+      "ipa": "/ɡɪv raɪz tuː ˈsʌmθɪŋ/",
+      "meaning": "gây ra, dẫn đến điều gì đó",
+      "example": "Living in a new country can give rise to stress.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.8,
+        "interval": 3,
+        "due": 1797195600000,
+        "introducedAt": 1796985550246,
+        "lastReviewed": 1796989538893,
+        "reps": 8,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985550246,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985661122,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985828925,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985877138,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985898481,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989341577,
+            "rating": 4,
+            "interval": 2
+          },
+          {
+            "timestamp": 1796989447827,
+            "rating": 3,
+            "interval": 2
+          },
+          {
+            "timestamp": 1796989538893,
+            "rating": 4,
+            "interval": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "word": "an educational setting",
+      "pos": "noun",
+      "sub": "setting /ˈsetɪŋ/ (n): bối cảnh, môi trường; educational (adj)",
+      "ipa": "/ən ˌedʒəˈkeɪʃənl ˈsetɪŋ/",
+      "meaning": "môi trường giáo dục",
+      "example": "In an educational setting, students from different countries often work together.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.65,
+        "interval": 5,
+        "due": 1797541200000,
+        "introducedAt": 1796985555843,
+        "lastReviewed": 1797146571716,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985555843,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985683673,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985833424,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989385402,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989496129,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989586554,
+            "rating": 4,
+            "interval": 2
+          },
+          {
+            "timestamp": 1797146571716,
+            "rating": 3,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "word": "status",
+      "pos": "noun",
+      "sub": "social status: địa vị xã hội; status quo /ˌsteɪtəs ˈkwoʊ/",
+      "ipa": "/ˈsteɪtəs/",
+      "meaning": "địa vị; tình trạng",
+      "example": "In my new school, my status as a newcomer was low at first.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.35,
+        "interval": 3,
+        "due": 1797195600000,
+        "introducedAt": 1796985559496,
+        "lastReviewed": 1796989527563,
+        "reps": 5,
+        "lapses": 0,
+        "streak": 1,
+        "weight": 10.2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985559496,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985690055,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989369681,
+            "rating": 3,
+            "interval": 5
+          },
+          {
+            "timestamp": 1796989473605,
+            "rating": 2,
+            "interval": 3
+          },
+          {
+            "timestamp": 1796989527563,
+            "rating": 3,
+            "interval": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "word": "treat people equally",
+      "pos": "phrase",
+      "sub": "equal /ˈiːkwəl/ (adj); equality /iˈkwɑːləti/ (n)",
+      "ipa": "/triːt ˈpiːpl ˈiːkwəli/",
+      "meaning": "đối xử bình đẳng với mọi người",
+      "example": "A good teacher treats people equally, whatever their nationality.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.65,
+        "interval": 6,
+        "due": 1797454800000,
+        "introducedAt": 1796985563603,
+        "lastReviewed": 1796989541713,
+        "reps": 5,
+        "lapses": 0,
+        "streak": 4,
+        "weight": 2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985563603,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985706723,
+            "rating": 4,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989372084,
+            "rating": 3,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989453593,
+            "rating": 3,
+            "interval": 4
+          },
+          {
+            "timestamp": 1796989541713,
+            "rating": 4,
+            "interval": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "word": "critical",
+      "pos": "adj",
+      "sub": "be critical of: chỉ trích; criticize /ˈkrɪtɪsaɪz/ (v)",
+      "ipa": "/ˈkrɪtɪkl/",
+      "meaning": "chỉ trích; quan trọng, mang tính quyết định",
+      "example": "At first, I was critical of the food and the weather in my new city.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 3,
+        "due": 1797368400000,
+        "introducedAt": 1796985571438,
+        "lastReviewed": 1797146460051,
+        "reps": 6,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985571438,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985767414,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989391988,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989500715,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989588617,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797146460051,
+            "rating": 3,
+            "interval": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "word": "perceive sth/sb as sth/sb",
+      "pos": "phrase",
+      "sub": "perception /pərˈsepʃn/ (n); = see/view sb as",
+      "ipa": "/pərˈsiːv ˈsʌmθɪŋ æz ˈsʌmθɪŋ/",
+      "meaning": "nhìn nhận ai/cái gì là...",
+      "example": "Some locals perceive foreigners as rich, which can feel uncomfortable.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 5,
+        "due": 1797541200000,
+        "introducedAt": 1796985584504,
+        "lastReviewed": 1797146474647,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985584504,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985734424,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985844996,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989398998,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989503841,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989594310,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797146474647,
+            "rating": 3,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "word": "resent",
+      "pos": "verb",
+      "sub": "resentment /rɪˈzentmənt/ (n); resent doing sth",
+      "ipa": "/rɪˈzent/",
+      "meaning": "cảm thấy bực bội, oán giận",
+      "example": "At first, I resented having to follow so many new rules.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 5,
+        "due": 1797541200000,
+        "introducedAt": 1796985599540,
+        "lastReviewed": 1797146507658,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985599540,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985745603,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985848843,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989401561,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989510193,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989596570,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797146507658,
+            "rating": 3,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "word": "intrigued",
+      "pos": "adj",
+      "sub": "intrigue /ɪnˈtriːɡ/ (v): gây tò mò; intriguing /ɪnˈtriːɡɪŋ/ (adj)",
+      "ipa": "/ɪnˈtriːɡd/",
+      "meaning": "bị cuốn hút, tò mò",
+      "example": "I was intrigued by the street food in my new city.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.35,
+        "interval": 5,
+        "due": 1797541200000,
+        "introducedAt": 1796985612086,
+        "lastReviewed": 1797146444613,
+        "reps": 9,
+        "lapses": 0,
+        "streak": 1,
+        "weight": 10.2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985612086,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985669613,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985820318,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985862388,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985889130,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989344448,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989443675,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989535246,
+            "rating": 2,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797146444613,
+            "rating": 3,
+            "interval": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "word": "novel",
+      "pos": "noun,adj",
+      "sub": "novelty /ˈnɑːvlti/ (n); novelist /ˈnɑːvəlɪst/ (n)",
+      "ipa": "/ˈnɑːvl/",
+      "meaning": "tiểu thuyết; mới lạ, chưa từng có",
+      "example": "Everything felt novel in my first week abroad.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 3,
+        "due": 1797368400000,
+        "introducedAt": 1796985617757,
+        "lastReviewed": 1797146522791,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 6,
+        "weight": 1,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1796985617757,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985758533,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1796985851876,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989434088,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989518716,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1796989597873,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797146522791,
+            "rating": 3,
+            "interval": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "word": "euphoria",
+      "pos": "noun",
+      "sub": "euphoric /juːˈfɔːrɪk/ (adj)",
+      "ipa": "/juːˈfɔːriə/",
+      "meaning": "sự hưng phấn tột độ; cảm giác ngây ngất",
+      "example": "On arrival, many travelers feel a wave of euphoria.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146436774,
+        "lastReviewed": 1797147102993,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146436774,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146741513,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147041390,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147102993,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "word": "letdown",
+      "pos": "noun",
+      "sub": "= disappointment /ˌdɪsəˈpɔɪntmənt/ (n)",
+      "ipa": "/ˈletdaʊn/",
+      "meaning": "sự thất vọng; nỗi hụt hẫng",
+      "example": "After all the excitement, the first weeks felt like a letdown.",
+      "srs": {
+        "state": "relearning",
+        "stepIndex": 0,
+        "easeFactor": 2.3,
+        "interval": 1,
+        "due": 1797320995566,
+        "introducedAt": 1797146441934,
+        "lastReviewed": 1797320395566,
+        "reps": 4,
+        "lapses": 1,
+        "streak": 0,
+        "weight": 66,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146441934,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146776704,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147077604,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797320395566,
+            "rating": 1,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "word": "inevitable",
+      "pos": "adj",
+      "sub": "inevitably /ɪnˈevɪtəbli/ (adv)",
+      "ipa": "/ɪnˈevɪtəbl/",
+      "meaning": "không thể tránh khỏi; tất yếu",
+      "example": "Some homesickness is inevitable when you live far from your family.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146451358,
+        "lastReviewed": 1797147505191,
+        "reps": 7,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146451358,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146687761,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147027195,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147093016,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147142271,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147492280,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147505191,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "word": "accustomed",
+      "pos": "adj",
+      "sub": "accustom /əˈkʌstəm/ (v); be used to (phrase)",
+      "ipa": "/əˈkʌstəmd/",
+      "meaning": "quen với; có thói quen",
+      "example": "It took me months to become accustomed to the cold weather.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146456409,
+        "lastReviewed": 1797147116517,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146456409,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146691127,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147061583,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147116517,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "word": "initial",
+      "pos": "noun,adj",
+      "sub": "initially /ɪˈnɪʃəli/ (adv); initials (n)",
+      "ipa": "/ɪˈnɪʃl/",
+      "meaning": "chữ cái đầu (của tên); ban đầu, đầu tiên",
+      "example": "My initial impression of the city was very positive.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146465166,
+        "lastReviewed": 1797147118434,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146465166,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146743854,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147063438,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147118434,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "word": "enthusiasm",
+      "pos": "noun",
+      "sub": "enthusiastic /ɪnˌθuːziˈæstɪk/ (adj)",
+      "ipa": "/ɪnˈθuːziæzəm/",
+      "meaning": "sự nhiệt huyết; sự hào hứng",
+      "example": "She started her new course with great enthusiasm.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146471334,
+        "lastReviewed": 1797147112591,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146471334,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146761654,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147048071,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147112591,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "word": "irritation",
+      "pos": "noun",
+      "sub": "irritate /ˈɪrɪteɪt/ (v); irritable /ˈɪrɪtəbl/ (adj)",
+      "ipa": "/ˌɪrɪˈteɪʃn/",
+      "meaning": "sự khó chịu, bực bội; sự kích ứng",
+      "example": "Small problems with the bus system caused me a lot of irritation.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146482702,
+        "lastReviewed": 1797147511305,
+        "reps": 8,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146482702,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146695278,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147031742,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147096951,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147158705,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147494387,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147499784,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147511305,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "word": "frustration",
+      "pos": "noun",
+      "sub": "frustrate /ˈfrʌstreɪt/ (v); frustrating /frʌˈstreɪtɪŋ/ (adj)",
+      "ipa": "/frʌˈstreɪʃn/",
+      "meaning": "sự chán nản; sự bực bội",
+      "example": "Not being able to explain myself in English led to deep frustration.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146492400,
+        "lastReviewed": 1797147120493,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146492400,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146766157,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147066894,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147120493,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "word": "depression",
+      "pos": "noun",
+      "sub": "depressed /dɪˈprest/ (adj); depressing /dɪˈpresɪŋ/ (adj)",
+      "ipa": "/dɪˈpreʃn/",
+      "meaning": "sự trầm cảm; sự suy thoái (kinh tế)",
+      "example": "Long periods of loneliness can lead to depression.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146503681,
+        "lastReviewed": 1797147132988,
+        "reps": 4,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146503681,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146769143,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147070216,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147132988,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "word": "withdrawn",
+      "pos": "adj",
+      "sub": "withdraw /wɪðˈdrɔː/ (v); withdrawal /wɪðˈdrɔːəl/ (n)",
+      "ipa": "/wɪðˈdrɔːn/",
+      "meaning": "thu mình, ít giao tiếp; kín đáo",
+      "example": "He became withdrawn and stopped joining class activities.",
+      "srs": {
+        "state": "relearning",
+        "stepIndex": 0,
+        "easeFactor": 2.3,
+        "interval": 1,
+        "due": 1797321027723,
+        "introducedAt": 1797146512182,
+        "lastReviewed": 1797320427723,
+        "reps": 4,
+        "lapses": 1,
+        "streak": 0,
+        "weight": 66,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146512182,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146781175,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147081171,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797320427723,
+            "rating": 1,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "word": "adapt to",
+      "pos": "verb",
+      "sub": "adapt /əˈdæpt/ (v); adaptation /ˌædæpˈteɪʃn/ (n)",
+      "ipa": "/əˈdæpt tuː/",
+      "meaning": "thích nghi với; điều chỉnh cho phù hợp với",
+      "example": "Most students adapt to life abroad within a few months.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1797146514915,
+        "lastReviewed": 1797146785987,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146514915,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146785987,
+            "rating": 4,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "word": "optimistic",
+      "pos": "adj",
+      "sub": "optimism /ˈɑːptɪmɪzəm/ (n); <> pessimistic /ˌpesɪˈmɪstɪk/ (adj)",
+      "ipa": "/ˌɑːptɪˈmɪstɪk/",
+      "meaning": "lạc quan",
+      "example": "Despite the difficulties, she stayed optimistic about her future.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1797146525992,
+        "lastReviewed": 1797146789564,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146525992,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146789564,
+            "rating": 4,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "word": "interpret",
+      "pos": "verb",
+      "sub": "interpretation /ɪnˌtɜːrprəˈteɪʃn/ (n); interpreter /ɪnˈtɜːrprətər/ (n)",
+      "ipa": "/ɪnˈtɜːrprət/",
+      "meaning": "diễn giải; hiểu (theo cách nào đó)",
+      "example": "It is easy to interpret a friendly smile in the wrong way.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.35,
+        "interval": 2,
+        "due": 1797454800000,
+        "introducedAt": 1797146529894,
+        "lastReviewed": 1797320488830,
+        "reps": 8,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 12.2,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146529894,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146727427,
+            "rating": 1,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147034176,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147099543,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147160850,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147496814,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147507579,
+            "rating": 3,
+            "interval": 1
+          },
+          {
+            "timestamp": 1797320488830,
+            "rating": 2,
+            "interval": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "word": "cultural cue",
+      "pos": "noun",
+      "sub": "cue /kjuː/ (n); = cultural signal",
+      "ipa": "/ˈkʌltʃərəl kjuː/",
+      "meaning": "dấu hiệu văn hóa; tín hiệu văn hóa",
+      "example": "Watching local people helped me notice cultural cues, such as how to greet others.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1797146535541,
+        "lastReviewed": 1797146535541,
+        "reps": 1,
+        "lapses": 0,
+        "streak": 1,
+        "weight": 8,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146535541,
+            "rating": 4,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "word": "subtle",
+      "pos": "adj",
+      "sub": "subtly /ˈsʌtli/ (adv); subtlety /ˈsʌtlti/ (n)",
+      "ipa": "/ˈsʌtl/",
+      "meaning": "tinh tế; khó nhận ra",
+      "example": "There are subtle differences in how people greet each other.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1797146541885,
+        "lastReviewed": 1797146794032,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146541885,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146794032,
+            "rating": 4,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "word": "anxiety",
+      "pos": "noun",
+      "sub": "anxious /ˈæŋkʃəs/ (adj); anxiously /ˈæŋkʃəsli/ (adv)",
+      "ipa": "/æŋˈzaɪəti/",
+      "meaning": "sự lo âu; nỗi lo lắng",
+      "example": "I felt anxiety before my first day at the new school.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 4,
+        "due": 1797454800000,
+        "introducedAt": 1797146547041,
+        "lastReviewed": 1797146798484,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146547041,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146798484,
+            "rating": 4,
+            "interval": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "word": "bother",
+      "pos": "noun,verb",
+      "sub": "bothersome /ˈbɑːðərsəm/ (adj); = annoy /əˈnɔɪ/ (v)",
+      "ipa": "/ˈbɑːðər/",
+      "meaning": "điều phiền toái; làm phiền; khiến ai đó lo lắng",
+      "example": "The noise from the street really bothered me at first.",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146557471,
+        "lastReviewed": 1797147072727,
+        "reps": 3,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146557471,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146771159,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147072727,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "word": "guideline",
+      "pos": "noun",
+      "ipa": "/ˈɡaɪdlaɪn/",
+      "meaning": "hướng dẫn; nguyên tắc chỉ đạo",
+      "example": "Doctors give guidelines on how much exercise adults need each week.",
+      "sub": "= recommendation /ˌrekəmenˈdeɪʃn/ (n)",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146563014,
+        "lastReviewed": 1797147075813,
+        "reps": 3,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146563014,
+            "rating": 2,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146773089,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797147075813,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "word": "diet",
+      "pos": "noun,verb",
+      "ipa": "/ˈdaɪət/",
+      "meaning": "chế độ ăn uống; chế độ ăn kiêng; ăn kiêng",
+      "example": "A healthy diet includes a lot of fruit and vegetables.",
+      "sub": "dietary /ˈdaɪəteri/ (adj); be on a diet (phrase)",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146581216,
+        "lastReviewed": 1797146801069,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146581216,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146801069,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "word": "take up",
+      "pos": "phrase",
+      "ipa": "/teɪk ʌp/",
+      "meaning": "bắt đầu (một sở thích); chiếm (thời gian, không gian)",
+      "example": "My father took up jogging when he turned fifty.",
+      "sub": "= start /stɑːrt/ (v); = occupy /ˈɑːkjupaɪ/ (v)",
+      "srs": {
+        "state": "review",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 1,
+        "due": 1797195600000,
+        "introducedAt": 1797146584763,
+        "lastReviewed": 1797146805011,
+        "reps": 2,
+        "lapses": 0,
+        "streak": 2,
+        "weight": 6,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797146584763,
+            "rating": 3,
+            "interval": 0
+          },
+          {
+            "timestamp": 1797146805011,
+            "rating": 3,
+            "interval": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "word": "home-prepared food",
+      "pos": "phrase",
+      "ipa": "/ˌhoʊm prɪˈperd fuːd/",
+      "meaning": "đồ ăn tự chuẩn bị (nấu tại nhà)",
+      "example": "Cooking for myself means I eat more home-prepared food than I did last year.",
+      "sub": "= homemade food /ˌhoʊmˈmeɪd fuːd/ (n)",
+      "srs": {
+        "state": "learning",
+        "stepIndex": 1,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797320990584,
+        "introducedAt": 1797320390584,
+        "lastReviewed": 1797320390584,
+        "reps": 1,
+        "lapses": 0,
+        "streak": 1,
+        "weight": 53,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797320390584,
+            "rating": 3,
+            "interval": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "word": "lift",
+      "pos": "noun,verb",
+      "ipa": "/lɪft/",
+      "meaning": "thang máy; nhấc lên, nâng lên",
+      "example": "Many people take the stairs instead of the lift to stay fit.",
+      "sub": "= elevator /ˈelɪveɪtər/ (n) (US)",
+      "srs": {
+        "state": "learning",
+        "stepIndex": 1,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797321001405,
+        "introducedAt": 1797320401405,
+        "lastReviewed": 1797320401405,
+        "reps": 1,
+        "lapses": 0,
+        "streak": 1,
+        "weight": 53,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797320401405,
+            "rating": 3,
+            "interval": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "word": "lie awake at night",
+      "pos": "phrase",
+      "ipa": "/laɪ əˈweɪk æt naɪt/",
+      "meaning": "nằm thức cả đêm, thức trắng đêm",
+      "example": "Some students lie awake at night worrying about their exams.",
+      "sub": "insomnia /ɪnˈsɑːmniə/ (n)",
+      "srs": {
+        "state": "learning",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797320498565,
+        "introducedAt": 1797320438565,
+        "lastReviewed": 1797320438565,
+        "reps": 1,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 55,
+        "isLeech": false,
+        "history": [
+          {
+            "timestamp": 1797320438565,
+            "rating": 1,
+            "interval": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "word": "attention level",
+      "pos": "noun",
+      "ipa": "/əˈtenʃn ˌlevl/",
+      "meaning": "mức độ tập trung, mức chú ý",
+      "example": "Taking short breaks during study can improve your attention level.",
+      "sub": "= concentration /ˌkɑːnsnˈtreɪʃn/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 45,
+      "word": "hygiene",
+      "pos": "noun",
+      "ipa": "/ˈhaɪdʒiːn/",
+      "meaning": "vệ sinh, sự sạch sẽ",
+      "example": "Good hygiene, such as washing your hands before meals, helps prevent illness.",
+      "sub": "hygienic /haɪˈdʒenɪk/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 46,
+      "word": "rubbish",
+      "pos": "noun",
+      "ipa": "/ˈrʌbɪʃ/",
+      "meaning": "rác, đồ bỏ đi",
+      "example": "Please put your rubbish in the bin before you leave the park.",
+      "sub": "= garbage /ˈɡɑːrbɪdʒ/ (n) (US)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 47,
+      "word": "broom",
+      "pos": "noun",
+      "ipa": "/bruːm/",
+      "meaning": "cái chổi",
+      "example": "She swept the kitchen floor with a broom after dinner.",
+      "sub": "sweep /swiːp/ (v); dustpan /ˈdʌstpæn/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 48,
+      "word": "cupboard",
+      "pos": "noun",
+      "ipa": "/ˈkʌbərd/",
+      "meaning": "tủ (đựng đồ, bát đĩa)",
+      "example": "The clean towels are in the cupboard next to the shower.",
+      "sub": "= cabinet /ˈkæbɪnət/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 49,
+      "word": "recreation",
+      "pos": "noun",
+      "ipa": "/ˌrekriˈeɪʃn/",
+      "meaning": "sự giải trí, hoạt động thư giãn",
+      "example": "The park offers many kinds of recreation, such as tennis and cycling.",
+      "sub": "recreational /ˌrekriˈeɪʃənl/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 50,
+      "word": "sauna",
+      "pos": "noun",
+      "ipa": "/ˈsɔːnə/",
+      "meaning": "phòng xông hơi; việc xông hơi",
+      "example": "After swimming, he relaxed in the sauna for ten minutes.",
+      "sub": "take a sauna (phrase)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 51,
+      "word": "entrance",
+      "pos": "noun",
+      "ipa": "/ˈentrəns/",
+      "meaning": "lối vào, cổng vào",
+      "example": "The entrance to the fitness center is on the left side of the building.",
+      "sub": "enter /ˈentər/ (v); entry /ˈentri/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 52,
+      "word": "exit",
+      "pos": "noun,verb",
+      "ipa": "/ˈeksɪt/",
+      "meaning": "lối ra; đi ra, rời khỏi",
+      "example": "In an emergency, walk to the nearest exit.",
+      "sub": "= way out (phrase)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 53,
+      "word": "T-shaped",
+      "pos": "adj",
+      "ipa": "/ˈtiː ʃeɪpt/",
+      "meaning": "có hình chữ T",
+      "example": "The fitness center is a T-shaped building with a pool at one end.",
+      "sub": "T-junction /ˈtiː dʒʌŋkʃn/ (n); L-shaped /ˈel ʃeɪpt/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 54,
+      "word": "supplement",
+      "pos": "noun",
+      "ipa": "/ˈsʌpləmənt/",
+      "meaning": "thực phẩm bổ sung; phần bổ sung",
+      "example": "Some athletes take a vitamin supplement every day.",
+      "sub": "dietary supplement (n); supplement /ˈsʌplɪment/ (v)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 55,
+      "word": "costume",
+      "pos": "noun",
+      "ipa": "/ˈkɑːstuːm/",
+      "meaning": "trang phục (biểu diễn, lễ hội)",
+      "example": "The dancers wore colorful costumes at the community festival.",
+      "sub": "= outfit /ˈaʊtfɪt/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 56,
+      "word": "informal dance",
+      "pos": "phrase",
+      "ipa": "/ɪnˈfɔːrml dæns/",
+      "meaning": "buổi khiêu vũ thân mật, không trang trọng",
+      "example": "We went to an informal dance at the community center on Friday night.",
+      "sub": "informal /ɪnˈfɔːrml/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 57,
+      "word": "talk",
+      "pos": "noun,verb",
+      "ipa": "/tɔːk/",
+      "meaning": "bài nói chuyện; cuộc nói chuyện; nói chuyện",
+      "example": "A doctor gave a talk about healthy eating at our school.",
+      "sub": "= lecture /ˈlektʃər/ (n); give a talk (phrase)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 58,
+      "word": "gathering",
+      "pos": "noun",
+      "ipa": "/ˈɡæðərɪŋ/",
+      "meaning": "buổi tụ họp, cuộc quây quần",
+      "example": "The sports club holds a gathering every month for new members.",
+      "sub": "gather /ˈɡæðər/ (v)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 59,
+      "word": "consist of",
+      "pos": "verb",
+      "ipa": "/kənˈsɪst əv/",
+      "meaning": "bao gồm, gồm có",
+      "example": "A balanced breakfast consists of fruit, eggs and bread.",
+      "sub": "= be made up of; comprise /kəmˈpraɪz/ (v)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 60,
+      "word": "injure",
+      "pos": "verb",
+      "ipa": "/ˈɪndʒər/",
+      "meaning": "làm bị thương, gây thương tích",
+      "example": "He injured his knee while he was playing soccer.",
+      "sub": "injury /ˈɪndʒəri/ (n); injured /ˈɪndʒərd/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 61,
+      "word": "south",
+      "pos": "noun,adj,adv",
+      "ipa": "/saʊθ/",
+      "meaning": "phía nam; miền nam; về phía nam",
+      "example": "Many international students live in the south of the city, where rent is cheaper.",
+      "sub": "southern /ˈsʌðərn/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 62,
+      "word": "north",
+      "pos": "noun,adj,adv",
+      "ipa": "/nɔːrθ/",
+      "meaning": "phía bắc; miền bắc; về phía bắc",
+      "example": "The university's main campus is in the north of the city.",
+      "sub": "northern /ˈnɔːrðərn/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 63,
+      "word": "west",
+      "pos": "noun,adj,adv",
+      "ipa": "/west/",
+      "meaning": "phía tây; miền tây; về phía tây",
+      "example": "Our house is on the west side of town, close to the river.",
+      "sub": "western /ˈwestərn/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 64,
+      "word": "east",
+      "pos": "noun,adj,adv",
+      "ipa": "/iːst/",
+      "meaning": "phía đông; miền đông; về phía đông",
+      "example": "The sun rises in the east, so my room gets light early.",
+      "sub": "eastern /ˈiːstərn/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 65,
+      "word": "entertain",
+      "pos": "verb",
+      "ipa": "/ˌentərˈteɪn/",
+      "meaning": "giải trí; chiêu đãi khách",
+      "example": "The hostel organizes quiz nights to entertain new students.",
+      "sub": "entertainment /ˌentərˈteɪnmənt/ (n); entertaining (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796991265844,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 66,
+      "word": "enter",
+      "pos": "verb",
+      "ipa": "/ˈentər/",
+      "meaning": "đi vào; nhập (dữ liệu)",
+      "example": "Please knock before you enter the classroom.",
+      "sub": "entrance /ˈentrəns/ (n); entry /ˈentri/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 67,
+      "word": "elevator",
+      "pos": "noun",
+      "ipa": "/ˈelɪveɪtər/",
+      "meaning": "thang máy",
+      "example": "The elevator was broken, so we walked up to the fifth floor.",
+      "sub": "= lift /lɪft/ (n, BrE)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 68,
+      "word": "insomnia",
+      "pos": "noun",
+      "ipa": "/ɪnˈsɑːmniə/",
+      "meaning": "chứng mất ngủ",
+      "example": "Worrying about exams gave him insomnia for several nights.",
+      "sub": "insomniac /ɪnˈsɑːmniæk/ (n, adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 69,
+      "word": "concentration",
+      "pos": "noun",
+      "ipa": "/ˌkɑːnsnˈtreɪʃn/",
+      "meaning": "sự tập trung",
+      "example": "Loud music makes it hard to keep my concentration when I study.",
+      "sub": "concentrate /ˈkɑːnsntreɪt/ (v)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 70,
+      "word": "hygienic",
+      "pos": "adj",
+      "ipa": "/haɪˈdʒenɪk/",
+      "meaning": "hợp vệ sinh; sạch sẽ",
+      "example": "The shared kitchen is clean and hygienic.",
+      "sub": "hygiene /ˈhaɪdʒiːn/ (n); unhygienic (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 71,
+      "word": "garbage",
+      "pos": "noun",
+      "ipa": "/ˈɡɑːrbɪdʒ/",
+      "meaning": "rác; rác thải",
+      "example": "Please put the garbage in the bin outside the door.",
+      "sub": "= rubbish /ˈrʌbɪʃ/ (n, BrE)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 72,
+      "word": "recreational",
+      "pos": "adj",
+      "ipa": "/ˌrekriˈeɪʃənl/",
+      "meaning": "thuộc giải trí; để thư giãn",
+      "example": "The campus has a recreational center with a pool and a gym.",
+      "sub": "recreation /ˌrekriˈeɪʃn/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 73,
+      "word": "gather",
+      "pos": "verb",
+      "ipa": "/ˈɡæðər/",
+      "meaning": "tụ họp; thu thập",
+      "example": "Students gathered in the hall to hear the welcome speech.",
+      "sub": "gathering /ˈɡæðərɪŋ/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 74,
+      "word": "comprise",
+      "pos": "verb",
+      "ipa": "/kəmˈpraɪz/",
+      "meaning": "bao gồm; gồm có",
+      "example": "The course comprises six modules and a final project.",
+      "sub": "= consist of; không dùng 'comprise of'",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 75,
+      "word": "injury",
+      "pos": "noun",
+      "ipa": "/ˈɪndʒəri/",
+      "meaning": "chấn thương; vết thương",
+      "example": "He missed two weeks of training because of a knee injury.",
+      "sub": "injure /ˈɪndʒər/ (v); injured (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 76,
+      "word": "entertainment",
+      "pos": "noun",
+      "ipa": "/ˌentərˈteɪnmənt/",
+      "meaning": "sự giải trí; hoạt động giải trí",
+      "example": "The town offers plenty of entertainment for students, from cinemas to concerts.",
+      "sub": "entertain /ˌentərˈteɪn/ (v); entertaining (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796992126372,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 77,
+      "word": "supervisor",
+      "pos": "noun",
+      "ipa": "/ˈsuːpərvaɪzər/",
+      "meaning": "người giám sát; người phụ trách",
+      "example": "My supervisor at work helped me plan my training.",
+      "sub": "supervise /ˈsuːpərvaɪz/ (v); supervision /ˌsuːpərˈvɪʒn/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796993687149,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 78,
+      "word": "vendor",
+      "pos": "noun",
+      "ipa": "/ˈvendər/",
+      "meaning": "người bán hàng; nhà cung cấp",
+      "example": "A street vendor near the station sells cheap fresh fruit.",
+      "sub": "= supplier /səˈplaɪər/ (n)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796993687149,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 79,
+      "word": "germ",
+      "pos": "noun",
+      "ipa": "/dʒɜːrm/",
+      "meaning": "vi trùng; mầm bệnh",
+      "example": "Wash your hands often to stop germs from spreading.",
+      "sub": "microbe /ˈmaɪkroʊb/ (n); germ-free (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796993687149,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 80,
+      "word": "roundabout",
+      "pos": "noun,adj",
+      "ipa": "/ˈraʊndəbaʊt/",
+      "meaning": "vòng xoay (giao thông); quanh co, gián tiếp",
+      "example": "Take the second exit at the roundabout and follow the signs.",
+      "sub": "= traffic circle (n, AmE); a roundabout way",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 81,
+      "word": "go straight on",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ streɪt ɑːn/",
+      "meaning": "đi thẳng (không rẽ)",
+      "example": "Go straight on for two blocks, then turn left at the bank.",
+      "sub": "= continue straight /kənˈtɪnjuː streɪt/",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 82,
+      "word": "go straight ahead",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ streɪt əˈhed/",
+      "meaning": "đi thẳng về phía trước",
+      "example": "Go straight ahead until you reach the park, then turn right.",
+      "sub": "= go straight on; keep going /kiːp ˈɡoʊɪŋ/",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 83,
+      "word": "corner",
+      "pos": "noun",
+      "ipa": "/ˈkɔːrnər/",
+      "meaning": "góc phố; góc (trong phòng)",
+      "example": "Turn left at the corner and you will see the station.",
+      "sub": "around the corner (ngay gần đây); on the corner (ở góc phố)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 84,
+      "word": "next to",
+      "pos": "prep",
+      "ipa": "/ˈnekst tuː/",
+      "meaning": "bên cạnh, kế bên",
+      "example": "My flat is next to the university library, so I walk to class.",
+      "sub": "= beside /bɪˈsaɪd/ (prep); opposite /ˈɑːpəzɪt/ (prep)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 85,
+      "word": "traffic lights",
+      "pos": "noun",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "meaning": "đèn giao thông",
+      "example": "Stop at the traffic lights and wait for the green light.",
+      "sub": "traffic light /ˈtræfɪk laɪt/ (n, số ít)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 86,
+      "word": "turn right",
+      "pos": "phrase",
+      "ipa": "/tɜːrn raɪt/",
+      "meaning": "rẽ phải",
+      "example": "Turn right at the next street and the hostel is on your left.",
+      "sub": "turn left (rẽ trái); go straight on",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 87,
+      "word": "turn east",
+      "pos": "phrase",
+      "ipa": "/tɜːrn iːst/",
+      "meaning": "rẽ về hướng đông",
+      "example": "After the bridge, turn east and follow the road for a kilometer.",
+      "sub": "= head east /hed iːst/; in an easterly direction",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 88,
+      "word": "go past",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ pæst/",
+      "meaning": "đi qua (một địa điểm)",
+      "example": "Go past the bridge and the museum is the next building.",
+      "sub": "= pass /pæs/ (v); go past sth (đi ngang qua cái gì)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 89,
+      "word": "go beyond",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ bɪˈjɑːnd/",
+      "meaning": "đi xa hơn, vượt qua (một điểm nào đó)",
+      "example": "Go beyond the market and you will find a quieter part of town.",
+      "sub": "beyond /bɪˈjɑːnd/ (prep); further than",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1796996064778,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 90,
+      "word": "rise",
+      "pos": "noun,verb",
+      "ipa": "/raɪz/",
+      "meaning": "sự tăng lên; tăng lên",
+      "example": "Living costs continue to rise in most big cities.",
+      "sub": "a rise in prices; rising /ˈraɪzɪŋ/ (adj)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 91,
+      "word": "upward trend",
+      "pos": "phrase",
+      "ipa": "/ˈʌpwərd trend/",
+      "meaning": "xu hướng tăng",
+      "example": "There has been an upward trend in the number of students studying abroad.",
+      "sub": "opposite: downward trend /ˈdaʊnwərd trend/",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 92,
+      "word": "peak",
+      "pos": "noun,verb",
+      "ipa": "/piːk/",
+      "meaning": "đỉnh cao; đạt đỉnh",
+      "example": "Sales peaked in December before falling sharply in January.",
+      "sub": "reach a peak; peak season (mùa cao điểm)",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 93,
+      "word": "fall",
+      "pos": "noun,verb",
+      "ipa": "/fɔːl/",
+      "meaning": "sự giảm; giảm xuống",
+      "example": "The number of visitors fell dramatically last summer.",
+      "sub": "= decline /dɪˈklaɪn/ (n,v); a fall in demand",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 94,
+      "word": "drop",
+      "pos": "noun,verb",
+      "ipa": "/drɑːp/",
+      "meaning": "sự giảm; giảm xuống",
+      "example": "Profits dropped by 15% in the third quarter.",
+      "sub": "= decrease /dɪˈkriːs/ (v); a sharp drop",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 95,
+      "word": "plunge",
+      "pos": "noun,verb",
+      "ipa": "/plʌndʒ/",
+      "meaning": "sự lao dốc; giảm mạnh",
+      "example": "Share prices plunged after the announcement.",
+      "sub": "= plummet /ˈplʌmɪt/ (v); a plunge in sales",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 96,
+      "word": "remain steady",
+      "pos": "phrase",
+      "ipa": "/rɪˈmeɪn ˈstedi/",
+      "meaning": "giữ ổn định, không thay đổi",
+      "example": "Demand remained steady throughout the period.",
+      "sub": "= stay stable /steɪ ˈsteɪbl/; level off",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 97,
+      "word": "plateau",
+      "pos": "noun,verb",
+      "ipa": "/plæˈtoʊ/",
+      "meaning": "giai đoạn ổn định; chững lại",
+      "example": "Growth plateaued after reaching 10% in 2023.",
+      "sub": "= level off /ˌlevl ˈɔːf/ (v); reach a plateau",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 98,
+      "word": "static",
+      "pos": "adj",
+      "ipa": "/ˈstætɪk/",
+      "meaning": "không đổi, giữ nguyên",
+      "example": "The figures have remained static for three years.",
+      "sub": "= unchanged /ʌnˈtʃeɪndʒd/ (adj); remain static",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    },
+    {
+      "id": 99,
+      "word": "fluctuate",
+      "pos": "verb",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "meaning": "dao động, biến động",
+      "example": "Oil prices fluctuated wildly during the crisis.",
+      "sub": "fluctuation /ˌflʌktʃuˈeɪʃn/ (n); fluctuate wildly",
+      "srs": {
+        "state": "new",
+        "stepIndex": 0,
+        "easeFactor": 2.5,
+        "interval": 0,
+        "due": 1797151045973,
+        "introducedAt": null,
+        "lastReviewed": null,
+        "reps": 0,
+        "lapses": 0,
+        "streak": 0,
+        "weight": 40,
+        "isLeech": false,
+        "history": []
+      }
+    }
+  ],
+  "extraNotes": [
+    {
+      "word": "sticky rice cake",
+      "meaning": "bánh chưng"
+    },
+    {
+      "word": "positive (adj)",
+      "meaning": "tích cực"
+    },
+    {
+      "word": "ancestor",
+      "meaning": "tổ tiên"
+    },
+    {
+      "word": "fault",
+      "meaning": "lỗi"
+    },
+    {
+      "word": "lack of humility",
+      "meaning": "thiếu sự khiêm tốn"
+    },
+    {
+      "word": "homesickness",
+      "meaning": "nỗi nhớ nhà"
+    },
+    {
+      "word": "notion",
+      "meaning": "quan niệm, quan điểm"
+    },
+    {
+      "word": "unspoken rules",
+      "meaning": "luật ngầm"
+    },
+    {
+      "word": "rather than (= instead of)",
+      "meaning": "thay vì"
+    }
+  ]
+}

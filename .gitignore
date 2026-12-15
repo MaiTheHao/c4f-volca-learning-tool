@@ -1,0 +1,8 @@
+node_modules/
+data/vocab.backup-*.json
+data/en/*.backup-*.json
+data/zh/*.backup-*.json
+data/*/*.tmp
+*.tmp
+*.log
+.DS_Store

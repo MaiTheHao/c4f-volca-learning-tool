@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Vocabulary: Starting Somewhere New (5.5 - 6.0)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <span class="badge">IELTS 5.5 – 6.0</span>
+        <h1>Starting Somewhere New</h1>
+        <p class="subtitle" id="vocabSubtitle">Danh sách từ vựng cốt lõi · ôn tập theo Anki SM-2 + trọng số ghi nhớ</p>
+      </div>
+      <div class="header-side">
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <button class="btn btn-add-vocab" id="openImportBtn" type="button">
+          <i data-lucide="plus"></i>
+          <span>Thêm từ mới</span>
+          <span class="queue-pill" id="queuePill" hidden>0</span>
+        </button>
+        <button class="btn btn-study" id="startStudyBtn" type="button">
+          <i data-lucide="target"></i>
+          <span>Bắt đầu ôn tập</span>
+          <span class="due-pill" id="duePill">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <i data-lucide="search" class="search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Tìm kiếm từ vựng, nghĩa tiếng Việt hoặc ví dụ..." />
+      </div>
+
+      <div class="filter-group" id="posFilters">
+        <button class="btn active" data-pos="all" type="button">Tất cả</button>
+        <button class="btn" data-pos="noun" type="button">Noun</button>
+        <button class="btn" data-pos="verb" type="button">Verb</button>
+        <button class="btn" data-pos="adj" type="button">Adjective</button>
+        <button class="btn" data-pos="adv" type="button">Adverb</button>
+        <button class="btn" data-pos="prep" type="button">Preposition</button>
+        <button class="btn" data-pos="phrase" type="button">Phrase / Collocation</button>
+      </div>
+
+      <label class="quality-filter">
+        <span class="sr-only">Lọc theo chất lượng dữ liệu</span>
+        <select id="qualityFilter" class="quality-select">
+          <option value="all">Chất lượng: Tất cả</option>
+          <option value="missing-example">Thiếu ví dụ</option>
+          <option value="missing-ipa">Thiếu IPA</option>
+          <option value="missing-sub">Thiếu ghi chú</option>
+          <option value="missing-any">Thiếu bất kỳ</option>
+        </select>
+      </label>
+
+      <button class="btn has-icon" id="copyVocabCsvBtn" type="button" disabled>
+        <i data-lucide="copy"></i>
+        <span>Copy CSV</span>
+      </button>
+
+      <button class="btn btn-toggle-meaning has-icon" id="toggleMeaningBtn" type="button" title="Làm mờ cột nghĩa để tự kiểm tra trí nhớ">
+        <i data-lucide="eye-off"></i>
+        Che nghĩa (Ôn tập)
+      </button>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="vocabTable">
+        <thead>
+          <tr>
+            <th class="col-id">#</th>
+            <th>Word / Phrase</th>
+            <th class="col-ipa">IPA</th>
+            <th>Meaning</th>
+            <th>Example Sentence</th>
+            <th class="col-state">Trạng thái</th>
+            <th class="col-weight">
+              <button class="th-sort" id="weightSortBtn" type="button" title="Sắp xếp theo trọng số">
+                Trọng số <span class="sort-indicator" id="sortIndicator"><i data-lucide="arrow-down"></i></span>
+              </button>
+            </th>
+          </tr>
+        </thead>
+        <tbody id="vocabBody"></tbody>
+      </table>
+      <div id="emptyState" class="empty-state" hidden>
+        Không có từ vựng nào phù hợp với bộ lọc hiện tại.
+      </div>
+      <div id="loadingState" class="empty-state">Đang tải dữ liệu từ vựng…</div>
+    </div>
+
+  </div>
+
+  <!-- Study Mode: Flashcard + 4 nút đánh giá kiểu Anki -->
+  <div class="study-overlay" id="studyOverlay" hidden>
+    <div class="study-panel" role="dialog" aria-modal="true" aria-labelledby="studyTitle">
+      <div class="study-topbar">
+        <div>
+          <span class="study-kicker" id="studyKicker">Ôn tập</span>
+          <h2 id="studyTitle">Spaced Repetition</h2>
+        </div>
+        <div class="study-topright">
+          <span class="study-counter" id="studyCounter">0 / 0</span>
+          <button class="icon-btn" id="closeStudyBtn" type="button" aria-label="Đóng chế độ ôn tập"><i data-lucide="x"></i></button>
+        </div>
+      </div>
+
+      <div class="study-progress-track">
+        <div class="study-progress-bar" id="studyProgressBar"></div>
+      </div>
+
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard-inner" id="flashcardInner">
+          <section class="face face-front">
+            <div class="face-top">
+              <span class="state-badge" id="cardState"></span>
+              <span class="weight-chip" id="cardWeight"></span>
+            </div>
+            <div class="card-word" id="cardWord"></div>
+            <div class="card-ipa" id="cardIpa"></div>
+            <button class="speak-btn speak-btn-lg" id="cardSpeakBtn" type="button"><i data-lucide="volume-2"></i> Nghe phát âm</button>
+            <p class="face-hint">Bấm thẻ hoặc nhấn <kbd>Space</kbd> để xem đáp án</p>
+          </section>
+
+          <section class="face face-back">
+            <div class="back-block">
+              <span class="back-label">Nghĩa</span>
+              <p id="cardMeaning"></p>
+            </div>
+            <div class="back-block">
+              <span class="back-label">Ví dụ</span>
+              <p id="cardExample"></p>
+            </div>
+            <div class="back-block" id="cardFamilyBlock">
+              <span class="back-label">Từ gia đình / ghi chú</span>
+              <p id="cardFamily"></p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="study-footer" id="studyFooter">
+        <button class="btn btn-reveal" id="revealBtn" type="button">
+          Hiện đáp án <kbd>Space</kbd>
+        </button>
+
+        <div class="rating-grid" id="ratingGrid" hidden>
+          <button class="rating-btn rating-again" data-rating="1" type="button">
+            <span class="rating-label">Again</span>
+            <span class="rating-interval" data-interval="1">—</span>
+            <kbd>1</kbd>
+          </button>
+          <button class="rating-btn rating-hard" data-rating="2" type="button">
+            <span class="rating-label">Hard</span>
+            <span class="rating-interval" data-interval="2">—</span>
+            <kbd>2</kbd>
+          </button>
+          <button class="rating-btn rating-good" data-rating="3" type="button">
+            <span class="rating-label">Good</span>
+            <span class="rating-interval" data-interval="3">—</span>
+            <kbd>3</kbd>
+          </button>
+          <button class="rating-btn rating-easy" data-rating="4" type="button">
+            <span class="rating-label">Easy</span>
+            <span class="rating-interval" data-interval="4">—</span>
+            <kbd>4</kbd>
+          </button>
+        </div>
+      </div>
+
+      <div class="study-empty" id="studyEmpty" hidden>
+        <p class="empty-icon"><i data-lucide="circle-check"></i></p>
+        <h3>Không còn thẻ đến hạn</h3>
+        <p id="studyEmptyText">Bạn đã hoàn thành hàng đợi hôm nay. Có thể ôn trước các thẻ sắp đến hạn hoặc đặt lại tiến độ.</p>
+        <div class="empty-actions">
+          <button class="btn" id="studyAheadBtn" type="button">Ôn trước thẻ sắp đến hạn</button>
+          <button class="btn btn-danger" id="resetProgressBtn" type="button">Đặt lại tiến độ</button>
+        </div>
+      </div>
+
+      <p class="study-hint">
+        Phím tắt: <kbd>Space</kbd> lật thẻ · <kbd>1</kbd>–<kbd>4</kbd> đánh giá · <kbd>Esc</kbd> đóng
+      </p>
+    </div>
+  </div>
+
+  <!-- Add Vocabulary: 3 kênh nhập -> 1 staging queue -> 1 nút SUBMIT -->
+  <div class="import-overlay" id="importOverlay" hidden>
+    <div class="import-panel" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+      <div class="import-topbar">
+        <div>
+          <span class="study-kicker" id="importKicker">Nhập từ vựng</span>
+          <h2 id="importTitle">Thêm từ mới vào hệ thống</h2>
+        </div>
+        <button class="icon-btn" id="closeImportBtn" type="button" aria-label="Đóng hộp thoại nhập từ"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="import-tabs" id="importTabs" role="tablist" aria-label="Cách nhập từ vựng">
+        <button class="import-tab active" data-import-tab="form" type="button" role="tab" aria-selected="true">Nhập Form</button>
+        <button class="import-tab" data-import-tab="csv-file" type="button" role="tab" aria-selected="false">Nạp file CSV</button>
+        <button class="import-tab" data-import-tab="csv-paste" type="button" role="tab" aria-selected="false">Dán CSV</button>
+        <button class="import-tab" data-import-tab="csv-update" type="button" role="tab" aria-selected="false">Cập nhật CSV</button>
+        <button class="import-tab" data-import-tab="ai-prompts" type="button" role="tab" aria-selected="false">AI Prompts</button>
+      </div>
+
+      <section class="import-tabpanel" data-import-panel="form">
+        <form class="import-form-grid" id="vocabForm">
+          <label class="import-field">
+            <span>Word / Phrase <b>*</b></span>
+            <input id="formWord" type="text" placeholder="obtain" required autocomplete="off" />
+          </label>
+          <div class="import-field import-pos-field" role="group" aria-labelledby="formPosLabel">
+            <span id="formPosLabel">Loại từ <b>*</b></span>
+            <div class="pos-choices" id="formPosGroup">
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="noun" />
+                <span>Noun</span>
+              </label>
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="verb" checked />
+                <span>Verb</span>
+              </label>
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="adj" />
+                <span>Adjective</span>
+              </label>
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="adv" />
+                <span>Adverb</span>
+              </label>
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="prep" />
+                <span>Preposition</span>
+              </label>
+              <label class="pos-choice">
+                <input type="checkbox" name="formPos" value="phrase" />
+                <span>Phrase</span>
+              </label>
+            </div>
+          </div>
+          <label class="import-field">
+            <span>IPA</span>
+            <input id="formIpa" type="text" placeholder="/əbˈteɪn/" autocomplete="off" />
+          </label>
+          <label class="import-field">
+            <span>Nghĩa tiếng Việt <b>*</b></span>
+            <input id="formMeaning" type="text" placeholder="đạt được" required autocomplete="off" />
+          </label>
+          <label class="import-field import-field-wide">
+            <span>Ví dụ</span>
+            <input id="formExample" type="text" placeholder="You need to obtain a student visa." autocomplete="off" />
+          </label>
+          <label class="import-field import-field-wide">
+            <span>Từ gia đình / ghi chú</span>
+            <input id="formSub" type="text" placeholder="acquire; gain" autocomplete="off" />
+          </label>
+          <div class="import-actions">
+            <button class="btn btn-primary has-icon" id="addFormToQueueBtn" type="submit"><i data-lucide="plus"></i> Thêm vào hàng đợi</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-file" hidden>
+        <input type="file" id="csvFileInput" accept=".csv,text/csv" hidden />
+        <div class="csv-dropzone" id="csvDropzone" role="button" tabindex="0" aria-label="Chọn hoặc kéo thả file CSV">
+          <span class="csv-dropzone-icon"><i data-lucide="file-text"></i></span>
+          <strong>Kéo thả file CSV vào đây</strong>
+          <span>hoặc bấm để chọn file (.csv, tối đa 500 từ mỗi lần gửi)</span>
+        </div>
+        <div class="import-actions">
+          <button class="btn has-icon" id="downloadSampleCsvBtn" type="button"><i data-lucide="download"></i> Tải CSV mẫu</button>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-paste" hidden>
+        <textarea id="csvPasteInput" class="csv-paste-input" rows="9" spellcheck="false"
+          placeholder="word,pos,ipa,meaning,example,sub&#10;obtain,verb,/əbˈteɪn/,đạt được,You need to obtain a student visa.,acquire"></textarea>
+        <div class="import-actions">
+          <button class="btn btn-primary has-icon" id="parsePasteToQueueBtn" type="button"><i data-lucide="plus"></i> Nạp CSV vào hàng đợi</button>
+          <button class="btn" id="clearPasteBtn" type="button">Xoá nội dung</button>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-update" hidden>
+        <p class="import-hint">
+          Dán CSV có cột <code>id</code> (copy từ bảng hoặc nút bút chì ở mỗi dòng).
+          Chỉ các trường nội dung được cập nhật; <b>SRS và lịch sử học được giữ nguyên</b>.
+          Ô <code>ipa</code>, <code>example</code>, <code>sub</code> để trống nghĩa là xoá.
+        </p>
+        <textarea id="csvUpdateInput" class="csv-paste-input" rows="9" spellcheck="false"
+          placeholder="id,word,pos,ipa,meaning,example,sub&#10;66,enter,verb,/ˈentər/,đi vào,Students enter the building through the main door.,entrance /ˈentrəns/ (n)"></textarea>
+        <div class="import-actions">
+          <button class="btn btn-primary has-icon" id="previewUpdateBtn" type="button"><i data-lucide="search"></i> Kiểm tra &amp; xem thay đổi</button>
+          <button class="btn" id="clearUpdateBtn" type="button">Xoá nội dung</button>
+        </div>
+
+        <div class="update-preview" id="updatePreview" hidden>
+          <div class="queue-head">
+            <h3>Xem trước cập nhật</h3>
+            <div class="queue-summary" id="updateSummary"></div>
+            <button class="btn btn-primary has-icon" id="applyUpdateBtn" type="button" disabled><i data-lucide="check"></i> Áp dụng</button>
+          </div>
+          <div class="queue-table-wrapper">
+            <table class="queue-table update-table">
+              <thead>
+                <tr>
+                  <th class="queue-col-index">#</th>
+                  <th>ID</th>
+                  <th>Word</th>
+                  <th>Trường thay đổi</th>
+                  <th>Trạng thái</th>
+                </tr>
+              </thead>
+              <tbody id="updateTableBody"></tbody>
+            </table>
+          </div>
+          <p class="queue-hint" id="updateHint"></p>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="ai-prompts" hidden>
+        <p class="import-hint">Copy một prompt, dán cùng dữ liệu của bạn vào AI, rồi đưa CSV nhận được vào tab <b>Dán CSV</b>, <b>Nạp file CSV</b> hoặc <b>Cập nhật CSV</b>.</p>
+        <div class="prompt-list" id="aiPromptsList"></div>
+      </section>
+
+      <section class="queue-section" id="queueSection">
+        <div class="queue-head">
+          <h3>Hàng đợi nhập <span class="queue-count" id="queueCount"></span></h3>
+          <div class="queue-summary" id="queueSummary"></div>
+          <button class="btn has-icon" id="copyQueueBtn" type="button" disabled><i data-lucide="copy"></i> Copy CSV</button>
+          <button class="btn" id="clearQueueBtn" type="button">Xoá hàng đợi</button>
+        </div>
+        <div class="queue-table-wrapper">
+          <table class="queue-table">
+            <thead>
+              <tr>
+                <th class="queue-col-index">#</th>
+                <th>Word</th>
+                <th>POS</th>
+                <th>IPA</th>
+                <th>Meaning</th>
+                <th>Example</th>
+                <th>Sub</th>
+                <th>Nguồn</th>
+                <th>Trạng thái</th>
+                <th><span class="sr-only">Xoá</span></th>
+              </tr>
+            </thead>
+            <tbody id="queueTableBody"></tbody>
+          </table>
+        </div>
+        <div class="queue-footer">
+          <span class="queue-hint">Chỉ dòng hợp lệ và không trùng mới được gửi. Từ đã có trong hệ thống sẽ bị bỏ qua để không ghi đè tiến độ SRS.</span>
+          <button class="btn btn-submit-queue has-icon" id="submitQueueBtn" type="button" disabled><i data-lucide="rocket"></i> SUBMIT toàn bộ vào hệ thống</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/vendor/lucide.min.js" defer></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

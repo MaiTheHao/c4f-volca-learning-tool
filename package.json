@@ -1,0 +1,23 @@
+{
+  "name": "vocab-srs-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IELTS vocabulary app with Anki-style spaced repetition (SM-2 + dynamic weight)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "test:srs": "node scripts/test-srs.js",
+    "test:import": "node scripts/test-import.js",
+    "test:update": "node scripts/test-update.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide": "^1.91.0"
+  }
+}

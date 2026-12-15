@@ -1,0 +1,207 @@
+{
+  "batch": "03",
+  "ids": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "entries": [
+    {
+      "id": 41,
+      "word": "home-prepared food",
+      "pos": "phrase",
+      "ipa": "/ˌhoʊm prɪˈperd fuːd/",
+      "meaning": "đồ ăn tự chuẩn bị (nấu tại nhà)",
+      "example": "Cooking for myself means I eat more home-prepared food than I did last year.",
+      "sub": "= homemade food /ˌhoʊmˈmeɪd fuːd/ (n)"
+    },
+    {
+      "id": 42,
+      "word": "lift",
+      "pos": "noun,verb",
+      "ipa": "/lɪft/",
+      "meaning": "thang máy; nhấc lên, nâng lên",
+      "example": "Many people take the stairs instead of the lift to stay fit.",
+      "sub": "= elevator /ˈelɪveɪtər/ (n) (US)"
+    },
+    {
+      "id": 43,
+      "word": "lie awake at night",
+      "pos": "phrase",
+      "ipa": "/laɪ əˈweɪk æt naɪt/",
+      "meaning": "nằm thức cả đêm, thức trắng đêm",
+      "example": "Some students lie awake at night worrying about their exams.",
+      "sub": "insomnia /ɪnˈsɑːmniə/ (n)"
+    },
+    {
+      "id": 44,
+      "word": "attention level",
+      "pos": "noun",
+      "ipa": "/əˈtenʃn ˌlevl/",
+      "meaning": "mức độ tập trung, mức chú ý",
+      "example": "Taking short breaks during study can improve your attention level.",
+      "sub": "= concentration /ˌkɑːnsnˈtreɪʃn/ (n)"
+    },
+    {
+      "id": 45,
+      "word": "hygiene",
+      "pos": "noun",
+      "ipa": "/ˈhaɪdʒiːn/",
+      "meaning": "vệ sinh, sự sạch sẽ",
+      "example": "Good hygiene, such as washing your hands before meals, helps prevent illness.",
+      "sub": "hygienic /haɪˈdʒenɪk/ (adj)"
+    },
+    {
+      "id": 46,
+      "word": "rubbish",
+      "pos": "noun",
+      "ipa": "/ˈrʌbɪʃ/",
+      "meaning": "rác, đồ bỏ đi",
+      "example": "Please put your rubbish in the bin before you leave the park.",
+      "sub": "= garbage /ˈɡɑːrbɪdʒ/ (n) (US)"
+    },
+    {
+      "id": 47,
+      "word": "broom",
+      "pos": "noun",
+      "ipa": "/bruːm/",
+      "meaning": "cái chổi",
+      "example": "She swept the kitchen floor with a broom after dinner.",
+      "sub": "sweep /swiːp/ (v); dustpan /ˈdʌstpæn/ (n)"
+    },
+    {
+      "id": 48,
+      "word": "cupboard",
+      "pos": "noun",
+      "ipa": "/ˈkʌbərd/",
+      "meaning": "tủ (đựng đồ, bát đĩa)",
+      "example": "The clean towels are in the cupboard next to the shower.",
+      "sub": "= cabinet /ˈkæbɪnət/ (n)"
+    },
+    {
+      "id": 49,
+      "word": "recreation",
+      "pos": "noun",
+      "ipa": "/ˌrekriˈeɪʃn/",
+      "meaning": "sự giải trí, hoạt động thư giãn",
+      "example": "The park offers many kinds of recreation, such as tennis and cycling.",
+      "sub": "recreational /ˌrekriˈeɪʃənl/ (adj)"
+    },
+    {
+      "id": 50,
+      "word": "sauna",
+      "pos": "noun",
+      "ipa": "/ˈsɔːnə/",
+      "meaning": "phòng xông hơi; việc xông hơi",
+      "example": "After swimming, he relaxed in the sauna for ten minutes.",
+      "sub": "take a sauna (phrase)"
+    },
+    {
+      "id": 51,
+      "word": "entrance",
+      "pos": "noun",
+      "ipa": "/ˈentrəns/",
+      "meaning": "lối vào, cổng vào",
+      "example": "The entrance to the fitness center is on the left side of the building.",
+      "sub": "enter /ˈentər/ (v); entry /ˈentri/ (n)"
+    },
+    {
+      "id": 52,
+      "word": "exit",
+      "pos": "noun,verb",
+      "ipa": "/ˈeksɪt/",
+      "meaning": "lối ra; đi ra, rời khỏi",
+      "example": "In an emergency, walk to the nearest exit.",
+      "sub": "= way out (phrase)"
+    },
+    {
+      "id": 53,
+      "word": "T-shaped",
+      "pos": "adj",
+      "ipa": "/ˈtiː ʃeɪpt/",
+      "meaning": "có hình chữ T",
+      "example": "The fitness center is a T-shaped building with a pool at one end.",
+      "sub": "T-junction /ˈtiː dʒʌŋkʃn/ (n); L-shaped /ˈel ʃeɪpt/ (adj)"
+    },
+    {
+      "id": 54,
+      "word": "supplement",
+      "pos": "noun",
+      "ipa": "/ˈsʌpləmənt/",
+      "meaning": "thực phẩm bổ sung; phần bổ sung",
+      "example": "Some athletes take a vitamin supplement every day.",
+      "sub": "dietary supplement (n); supplement /ˈsʌplɪment/ (v)"
+    },
+    {
+      "id": 55,
+      "word": "costume",
+      "pos": "noun",
+      "ipa": "/ˈkɑːstuːm/",
+      "meaning": "trang phục (biểu diễn, lễ hội)",
+      "example": "The dancers wore colorful costumes at the community festival.",
+      "sub": "= outfit /ˈaʊtfɪt/ (n)"
+    },
+    {
+      "id": 56,
+      "word": "informal dance",
+      "pos": "phrase",
+      "ipa": "/ɪnˈfɔːrml dæns/",
+      "meaning": "buổi khiêu vũ thân mật, không trang trọng",
+      "example": "We went to an informal dance at the community center on Friday night.",
+      "sub": "informal /ɪnˈfɔːrml/ (adj)"
+    },
+    {
+      "id": 57,
+      "word": "talk",
+      "pos": "noun,verb",
+      "ipa": "/tɔːk/",
+      "meaning": "bài nói chuyện; cuộc nói chuyện; nói chuyện",
+      "example": "A doctor gave a talk about healthy eating at our school.",
+      "sub": "= lecture /ˈlektʃər/ (n); give a talk (phrase)"
+    },
+    {
+      "id": 58,
+      "word": "gathering",
+      "pos": "noun",
+      "ipa": "/ˈɡæðərɪŋ/",
+      "meaning": "buổi tụ họp, cuộc quây quần",
+      "example": "The sports club holds a gathering every month for new members.",
+      "sub": "gather /ˈɡæðər/ (v)"
+    },
+    {
+      "id": 59,
+      "word": "consist of",
+      "pos": "verb",
+      "ipa": "/kənˈsɪst əv/",
+      "meaning": "bao gồm, gồm có",
+      "example": "A balanced breakfast consists of fruit, eggs and bread.",
+      "sub": "= be made up of; comprise /kəmˈpraɪz/ (v)"
+    },
+    {
+      "id": 60,
+      "word": "injure",
+      "pos": "verb",
+      "ipa": "/ˈɪndʒər/",
+      "meaning": "làm bị thương, gây thương tích",
+      "example": "He injured his knee while he was playing soccer.",
+      "sub": "injury /ˈɪndʒəri/ (n); injured /ˈɪndʒərd/ (adj)"
+    }
+  ]
+}

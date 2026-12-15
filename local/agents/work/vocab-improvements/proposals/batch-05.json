@@ -1,0 +1,177 @@
+{
+  "batch": "05",
+  "ids": [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],
+  "entries": [
+    {
+      "id": 81,
+      "word": "go straight on",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ streɪt ɑːn/",
+      "meaning": "đi thẳng (không rẽ)",
+      "example": "Go straight on for two blocks, then turn left at the bank.",
+      "sub": "= continue straight /kənˈtɪnjuː streɪt/"
+    },
+    {
+      "id": 82,
+      "word": "go straight ahead",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ streɪt əˈhed/",
+      "meaning": "đi thẳng về phía trước",
+      "example": "Go straight ahead until you reach the park, then turn right.",
+      "sub": "= go straight on; keep going /kiːp ˈɡoʊɪŋ/"
+    },
+    {
+      "id": 83,
+      "word": "corner",
+      "pos": "noun",
+      "ipa": "/ˈkɔːrnər/",
+      "meaning": "góc phố; góc (trong phòng)",
+      "example": "Turn left at the corner and you will see the station.",
+      "sub": "around the corner (ngay gần đây); on the corner (ở góc phố)"
+    },
+    {
+      "id": 84,
+      "word": "next to",
+      "pos": "prep",
+      "ipa": "/ˈnekst tuː/",
+      "meaning": "bên cạnh, kế bên",
+      "example": "My flat is next to the university library, so I walk to class.",
+      "sub": "= beside /bɪˈsaɪd/ (prep); opposite /ˈɑːpəzɪt/ (prep)"
+    },
+    {
+      "id": 85,
+      "word": "traffic lights",
+      "pos": "noun",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "meaning": "đèn giao thông",
+      "example": "Stop at the traffic lights and wait for the green light.",
+      "sub": "traffic light /ˈtræfɪk laɪt/ (n, số ít)"
+    },
+    {
+      "id": 86,
+      "word": "turn right",
+      "pos": "phrase",
+      "ipa": "/tɜːrn raɪt/",
+      "meaning": "rẽ phải",
+      "example": "Turn right at the next street and the hostel is on your left.",
+      "sub": "turn left (rẽ trái); go straight on"
+    },
+    {
+      "id": 87,
+      "word": "turn east",
+      "pos": "phrase",
+      "ipa": "/tɜːrn iːst/",
+      "meaning": "rẽ về hướng đông",
+      "example": "After the bridge, turn east and follow the road for a kilometer.",
+      "sub": "= head east /hed iːst/; in an easterly direction"
+    },
+    {
+      "id": 88,
+      "word": "go past",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ pæst/",
+      "meaning": "đi qua (một địa điểm)",
+      "example": "Go past the bridge and the museum is the next building.",
+      "sub": "= pass /pæs/ (v); go past sth (đi ngang qua cái gì)"
+    },
+    {
+      "id": 89,
+      "word": "go beyond",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ bɪˈjɑːnd/",
+      "meaning": "đi xa hơn, vượt qua (một điểm nào đó)",
+      "example": "Go beyond the market and you will find a quieter part of town.",
+      "sub": "beyond /bɪˈjɑːnd/ (prep); further than"
+    },
+    {
+      "id": 90,
+      "word": "rise",
+      "pos": "noun,verb",
+      "ipa": "/raɪz/",
+      "meaning": "sự tăng lên; tăng lên",
+      "example": "Living costs continue to rise in most big cities.",
+      "sub": "a rise in prices; rising /ˈraɪzɪŋ/ (adj)"
+    },
+    {
+      "id": 91,
+      "word": "upward trend",
+      "pos": "phrase",
+      "ipa": "/ˈʌpwərd trend/",
+      "meaning": "xu hướng tăng",
+      "example": "There has been an upward trend in the number of students studying abroad.",
+      "sub": "opposite: downward trend /ˈdaʊnwərd trend/"
+    },
+    {
+      "id": 92,
+      "word": "peak",
+      "pos": "noun,verb",
+      "ipa": "/piːk/",
+      "meaning": "đỉnh cao; đạt đỉnh",
+      "example": "Sales peaked in December before falling sharply in January.",
+      "sub": "reach a peak; peak season (mùa cao điểm)"
+    },
+    {
+      "id": 93,
+      "word": "fall",
+      "pos": "noun,verb",
+      "ipa": "/fɔːl/",
+      "meaning": "sự giảm; giảm xuống",
+      "example": "The number of visitors fell dramatically last summer.",
+      "sub": "= decline /dɪˈklaɪn/ (n,v); a fall in demand"
+    },
+    {
+      "id": 94,
+      "word": "drop",
+      "pos": "noun,verb",
+      "ipa": "/drɑːp/",
+      "meaning": "sự giảm; giảm xuống",
+      "example": "Profits dropped by 15% in the third quarter.",
+      "sub": "= decrease /dɪˈkriːs/ (v); a sharp drop"
+    },
+    {
+      "id": 95,
+      "word": "plunge",
+      "pos": "noun,verb",
+      "ipa": "/plʌndʒ/",
+      "meaning": "sự lao dốc; giảm mạnh",
+      "example": "Share prices plunged after the announcement.",
+      "sub": "= plummet /ˈplʌmɪt/ (v); a plunge in sales"
+    },
+    {
+      "id": 96,
+      "word": "remain steady",
+      "pos": "phrase",
+      "ipa": "/rɪˈmeɪn ˈstedi/",
+      "meaning": "giữ ổn định, không thay đổi",
+      "example": "Demand remained steady throughout the period.",
+      "sub": "= stay stable /steɪ ˈsteɪbl/; level off"
+    },
+    {
+      "id": 97,
+      "word": "plateau",
+      "pos": "noun,verb",
+      "ipa": "/plæˈtoʊ/",
+      "meaning": "giai đoạn ổn định; chững lại",
+      "example": "Growth plateaued after reaching 10% in 2023.",
+      "sub": "= level off /ˌlevl ˈɔːf/ (v); reach a plateau"
+    },
+    {
+      "id": 98,
+      "word": "static",
+      "pos": "adj",
+      "ipa": "/ˈstætɪk/",
+      "meaning": "không đổi, giữ nguyên",
+      "example": "The figures have remained static for three years.",
+      "sub": "= unchanged /ʌnˈtʃeɪndʒd/ (adj); remain static"
+    },
+    {
+      "id": 99,
+      "word": "fluctuate",
+      "pos": "verb",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "meaning": "dao động, biến động",
+      "example": "Oil prices fluctuated wildly during the crisis.",
+      "sub": "fluctuation /ˌflʌktʃuˈeɪʃn/ (n); fluctuate wildly"
+    }
+  ]
+}
