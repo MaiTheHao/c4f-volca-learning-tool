@@ -1,8 +1,37 @@
+# Dependencies
 node_modules/
-data/vocab.backup-*.json
-data/en/*.backup-*.json
-data/zh/*.backup-*.json
-data/*/*.tmp
+local/
+
+# Instance data: từ vựng, tiến độ SRS, backup, file tạm
+data/
 *.tmp
+*.bak
+
+# Biến môi trường / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
 *.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test / build output
+coverage/
+.nyc_output/
+dist/
+build/
+
+# Editor / IDE / OS
 .DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
