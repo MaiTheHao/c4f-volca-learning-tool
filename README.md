@@ -12,7 +12,22 @@
 
 ## Hướng dẫn cài đặt và sử dụng
 
-### Cách 1: Chạy trực tiếp trên máy tính
+### Cách 1: Chạy bằng Docker image từ Docker Hub (Ưu tiên — nhanh nhất)
+
+Nếu máy tính đã có Docker, bạn có thể chạy ứng dụng ngay bằng image có sẵn trên Docker Hub mà không cần tải mã nguồn hay build:
+
+```bash
+IMAGE="c4fdocker/volca-learning:${TAG:-latest}"
+docker run -d --name volca-learning -p 3000:3000 -v volca_data:/app/data "$IMAGE"
+```
+
+Sau khi container khởi động, hãy mở trình duyệt web và truy cập địa chỉ: **`http://127.0.0.1:3000`**
+
+_(Mặc định dùng tag `latest`. Để dùng phiên bản cụ thể, hãy đặt biến `TAG` trước khi chạy, ví dụ: `export TAG=1.0.0`.)_
+
+_(Volume `volca_data` giúp tự động giữ lại toàn bộ từ vựng và tiến độ học kể cả khi cập nhật hoặc khởi động lại container)._
+
+### Cách 2: Chạy trực tiếp trên máy tính
 
 Bạn chỉ cần cài đặt sẵn [Node.js](https://nodejs.org/) (phiên bản 18 trở lên) trên máy, sau đó mở Terminal (hoặc Command Prompt) tại thư mục chứa ứng dụng và chạy:
 
@@ -25,9 +40,9 @@ Sau khi màn hình báo khởi động thành công, hãy mở trình duyệt we
 
 _(Tùy chọn nâng cao: Bạn có thể đổi cổng kết nối mặc định thông qua biến `PORT` hoặc địa chỉ `HOST`)._
 
-### Cách 2: Chạy bằng Docker (Khuyên dùng để giữ dữ liệu an toàn)
+### Cách 3: Tự build Docker image từ mã nguồn
 
-Nếu máy tính đã có Docker, bạn có thể đóng gói và chạy ứng dụng bằng 2 lệnh sau:
+Nếu bạn muốn tự đóng gói ứng dụng từ mã nguồn, hãy chạy:
 
 ```bash
 docker build -t volca-learning-tool .
@@ -42,4 +57,4 @@ Toàn bộ danh sách từ vựng và lịch sử ôn tập của bạn được
 
 ## Giấy phép
 
-Phát hành theo giấy phép [MIT License](LICENSE) — hoàn toàn miễn phí cho mục đích học tập, cá nhân và thương mại.
+Phát hành theo giấy phép [MIT License](LICENSE.txt) — hoàn toàn miễn phí cho mục đích học tập, cá nhân và thương mại.
