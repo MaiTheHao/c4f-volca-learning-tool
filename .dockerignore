@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+*.log
+*.tmp
+data/**/*.tmp
+data/**/*.backup-*.json
+data/vocab.backup-*.json
+.DS_Store
+legacy
