@@ -15,7 +15,7 @@ export function renderIcons(root = document) {
   const lucide = window.lucide;
   if (!lucide?.createIcons) {
     if (!warned) {
-      console.warn('[icons] Không tìm thấy Lucide — kiểm tra /vendor/lucide.min.js');
+      console.warn('[icons] Không tìm thấy Lucide — kiểm tra ./vendor/lucide.min.js');
       warned = true;
     }
     return;

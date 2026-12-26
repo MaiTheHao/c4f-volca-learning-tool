@@ -2,16 +2,21 @@
   "name": "vocab-srs-app",
   "version": "1.0.0",
   "private": true,
-  "description": "IELTS vocabulary app with Anki-style spaced repetition (SM-2 + dynamic weight)",
+  "description": "Ứng dụng học từ vựng đa ngôn ngữ (EN + ZH) với spaced repetition SM-2 + dynamic weight",
   "type": "module",
-  "main": "src/server.js",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "start": "node index.js",
+    "dev": "node --watch index.js",
     "migrate": "node scripts/migrate.js",
+    "migrate:split": "node scripts/migrate-split.js",
     "test:srs": "node scripts/test-srs.js",
-    "test:import": "node scripts/test-import.js",
-    "test:update": "node scripts/test-update.js"
+    "test:import": "node tests/en/test-import.js",
+    "test:update": "node tests/en/test-update.js",
+    "test:en": "node tests/en/test-import.js && node tests/en/test-update.js && node tests/en/test-data.js && node tests/en/test-controller.js && node tests/en/test-api.js",
+    "test:zh": "node tests/zh/test-schema.js && node tests/zh/test-controller.js && node tests/zh/test-web-assets.js && node tests/zh/test-api.js",
+    "test:architecture": "node scripts/test-architecture.js",
+    "test": "npm run test:srs && npm run test:en && npm run test:zh && npm run test:architecture"
   },
   "engines": {
     "node": ">=18"

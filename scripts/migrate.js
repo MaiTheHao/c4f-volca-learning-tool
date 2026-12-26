@@ -1,24 +1,40 @@
 #!/usr/bin/env node
 /**
- * Migration: legacy/index.html  ->  data/vocab.json
+ * Migration: legacy/index.html  ->  data/en/vocab.json
  *
  * - Trích xuất `vocabData` (37 từ) và `extraNotes` từ file HTML cũ.
  * - Chạy initVocabCard() cho từng từ để bổ sung object `srs`.
- * - Nếu data/vocab.json đã tồn tại, giữ nguyên tiến độ học (srs) theo id,
+ * - Nếu data/en/vocab.json đã tồn tại, giữ nguyên tiến độ học (srs) theo id,
  *   nhờ vậy chạy lại script không xóa mất lịch ôn.
+ * - Không chạm data/zh và không đổi data/vocab.json.
  *
- * Cách dùng: node scripts/migrate.js [đường/dẫn/index.html]
+ * Cách dùng: node scripts/migrate.js [đường/dẫn/index.html] [--root <dir>]
  */
-import { readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { initVocabCard } from '../shared/algorithm.js';
+import { initVocabCard } from '../src/shared/algorithm.js';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DATA_FILE = path.join(ROOT, 'data', 'vocab.json');
-const LEGACY_FILE = process.argv[2]
-  ? path.resolve(process.argv[2])
-  : path.join(ROOT, 'legacy', 'index.html');
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+
+// Root mặc định là repo root (suy từ vị trí script).
+function parseArgs(argv) {
+  let root = path.resolve(SCRIPT_DIR, '..');
+  let legacyArg = null;
+  for (let i = 0; i < argv.length; i += 1) {
+    if (argv[i] === '--root' && argv[i + 1]) {
+      root = path.resolve(argv[i + 1]);
+      i += 1;
+    } else if (legacyArg === null) {
+      legacyArg = argv[i];
+    }
+  }
+  return { root, legacyArg };
+}
+
+const { root: ROOT, legacyArg } = parseArgs(process.argv.slice(2));
+const DATA_FILE = path.join(ROOT, 'data', 'en', 'vocab.json');
+const LEGACY_FILE = legacyArg ? path.resolve(legacyArg) : path.join(ROOT, 'legacy', 'index.html');
 
 /** Cắt đúng literal mảng `[...]` bắt đầu từ vị trí khai báo biến. */
 function extractArrayLiteral(source, variableName) {
@@ -105,11 +121,12 @@ async function main() {
   };
 
   const tmp = `${DATA_FILE}.tmp`;
+  await mkdir(path.dirname(DATA_FILE), { recursive: true });
   await writeFile(tmp, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
   await rename(tmp, DATA_FILE);
 
   const kept = words.filter((word) => existing.get(String(word.id))?.srs).length;
-  console.log(`✓ Migrated ${words.length} từ + ${extraNotes.length} ghi chú -> data/vocab.json`);
+  console.log(`✓ Migrated ${words.length} từ + ${extraNotes.length} ghi chú -> data/en/vocab.json`);
   if (kept > 0) console.log(`  Giữ tiến độ SRS cũ cho ${kept} từ.`);
 }
 

@@ -1,33 +1,47 @@
 /**
  * ============================================================================
- *  importQueue.js — Staging queue dùng chung cho 3 kênh nhập từ vựng
- *  Form / CSV file / CSV paste đều đẩy vào MỘT queue object duy nhất, lưu
- *  localStorage. Chỉ khi bấm SUBMIT mới gọi POST /api/vocab/batch.
+ *  importQueue.js (ZH) — Staging queue riêng cho tiếng Trung.
+ *  Khóa localStorage riêng ZH, tách biệt hoàn toàn khỏi queue của EN.
+ *  Form / CSV file / CSV paste đẩy vào một queue; chỉ SUBMIT mới POST batch.
  * ============================================================================
  */
-import { normalizeWordEntry, validateWordEntry } from '/shared/vocabImport.js';
+import { validateZhEntry, zhDuplicateKey } from './dto/schema.js';
 
-const DEFAULT_STORAGE_KEY = 'vocab_import_queue_v1';
+const DEFAULT_STORAGE_KEY = 'zh_vocab_import_queue_v1';
 const SOURCES = new Set(['form', 'csv-file', 'csv-paste']);
+const CONTENT_FIELDS = ['word', 'pinyin', 'pos', 'meaning', 'example', 'examplePinyin', 'sub'];
 
 let queueSeq = 0;
 function createQueueId() {
   queueSeq += 1;
-  return `q_${Date.now().toString(36)}_${queueSeq.toString(36)}`;
+  return `zh_${Date.now().toString(36)}_${queueSeq.toString(36)}`;
 }
 
-function normalizeExistingWords(existingWords) {
+// Tập khóa trùng của deck hiện có (chỉ xét word đã chuẩn hóa ZH).
+function existingKeySet(existingWords) {
   const list = Array.isArray(existingWords) ? existingWords : [];
   return new Set(
     list
-      .map((item) => String(item && typeof item === 'object' ? item.word ?? '' : item ?? '').trim().toLowerCase())
+      .map((item) => zhDuplicateKey(item))
       .filter(Boolean)
   );
 }
 
+function pickContent(raw) {
+  const source = raw && typeof raw === 'object' ? raw : {};
+  const picked = {};
+  for (const field of CONTENT_FIELDS) picked[field] = source[field] ?? '';
+  return picked;
+}
+
+function normalizeEntry(raw) {
+  const { entry } = validateZhEntry(pickContent(raw));
+  return entry;
+}
+
 function sanitizeStoredItem(raw) {
   if (!raw || typeof raw !== 'object') return null;
-  const entry = normalizeWordEntry(raw);
+  const entry = normalizeEntry(raw);
   return {
     queueId: typeof raw.queueId === 'string' && raw.queueId ? raw.queueId : createQueueId(),
     ...entry,
@@ -39,7 +53,7 @@ function sanitizeStoredItem(raw) {
 }
 
 /**
- * Tạo một import queue độc lập, tự khôi phục trạng thái từ localStorage.
+ * Tạo import queue ZH độc lập, tự khôi phục từ localStorage.
  * @param {{ storageKey?: string }} options
  */
 export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
@@ -68,21 +82,21 @@ export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
 
   /**
    * Tính lại lỗi + trạng thái trùng cho toàn bộ queue rồi persist.
-   * Trùng với data/vocab.json -> 'existing'; trùng với item phía trước -> 'queue'.
+   * Trùng với deck hiện có -> 'existing'; trùng với item phía trước -> 'queue'.
    */
   function reconcile(existingWords = []) {
-    const existing = normalizeExistingWords(existingWords);
+    const existing = existingKeySet(existingWords);
     const seen = new Set();
 
     for (const item of items) {
-      const { errors, entry } = validateWordEntry(item);
+      const { errors, entry } = validateZhEntry(item);
       Object.assign(item, entry);
       item.errors = errors;
 
-      const key = item.word.toLowerCase();
-      if (existing.has(key)) {
+      const key = zhDuplicateKey(entry);
+      if (key && existing.has(key)) {
         item.duplicateOf = 'existing';
-      } else if (seen.has(key)) {
+      } else if (key && seen.has(key)) {
         item.duplicateOf = 'queue';
       } else {
         item.duplicateOf = null;
@@ -106,7 +120,7 @@ export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
 
     for (const raw of list) {
       if (!raw || typeof raw !== 'object') continue;
-      const entry = normalizeWordEntry(raw);
+      const entry = normalizeEntry(raw);
       const item = {
         queueId: createQueueId(),
         ...entry,
@@ -129,14 +143,18 @@ export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
     };
   }
 
-  /** Sửa inline một item; chỉ nhận các trường của schema (+ source). */
+  /** Sửa inline một item; chỉ nhận các trường nội dung ZH (+ source). */
   function updateItem(queueId, patch = {}, existingWords = []) {
     const item = items.find((candidate) => candidate.queueId === queueId);
     if (!item) return null;
 
     if (patch && typeof patch === 'object') {
       if (SOURCES.has(patch.source)) item.source = patch.source;
-      Object.assign(item, normalizeWordEntry({ ...item, ...patch }));
+      const merged = pickContent(item);
+      for (const field of CONTENT_FIELDS) {
+        if (patch[field] !== undefined) merged[field] = patch[field];
+      }
+      Object.assign(item, normalizeEntry(merged));
     }
 
     reconcile(existingWords);
@@ -177,7 +195,7 @@ export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
   function getSubmittableItems() {
     return items
       .filter((item) => item.errors.length === 0 && item.duplicateOf === null)
-      .map(({ word, pos, ipa, meaning, example, sub }) => ({ word, pos, ipa, meaning, example, sub }));
+      .map((item) => pickContent(item));
   }
 
   function getSummary() {
@@ -204,3 +222,5 @@ export function createImportQueue({ storageKey = DEFAULT_STORAGE_KEY } = {}) {
     getSummary
   };
 }
+
+export { DEFAULT_STORAGE_KEY };

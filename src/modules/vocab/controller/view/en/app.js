@@ -6,8 +6,8 @@ import {
   normalizePosList,
   parseCsvText,
   parseUpdateCsvText
-} from '/shared/vocabImport.js';
-import { buildUpdatePlan } from '/shared/vocabUpdate.js';
+} from './dto/vocabImport.js';
+import { buildUpdatePlan } from './dto/vocabUpdate.js';
 import { fetchStudyQueue, fetchVocab, patchVocabBatch, postReview, postVocabBatch, resetProgress } from './api.js';
 import { AI_PROMPT_TEMPLATES } from './aiPrompts.js';
 import { createImportQueue } from './importQueue.js';

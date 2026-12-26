@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chọn ngôn ngữ — Vocab SRS</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f6fa;
+      --card: #ffffff;
+      --text: #1b1f2a;
+      --muted: #5c6370;
+      --border: #e2e5ee;
+      --accent: #3557d6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    main { width: 100%; max-width: 720px; text-align: center; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { margin: 0 0 28px; color: var(--muted); }
+    .choices { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    a.choice {
+      display: block;
+      padding: 24px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    a.choice:hover, a.choice:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 24px rgba(53, 87, 214, 0.15);
+      outline: none;
+    }
+    .choice-code { display: block; font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: 0.08em; }
+    .choice-title { display: block; margin: 6px 0; font-size: 21px; font-weight: 700; }
+    .choice-desc { display: block; font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Chọn ngôn ngữ</h1>
+    <p>Mỗi ngôn ngữ có dữ liệu và tiến độ ôn tập riêng.</p>
+    <div class="choices">
+      <a class="choice" href="/en/">
+        <span class="choice-code">EN</span>
+        <span class="choice-title">English</span>
+        <span class="choice-desc">Từ vựng IELTS · SM-2 + trọng số</span>
+      </a>
+      <a class="choice" href="/zh/">
+        <span class="choice-code">ZH</span>
+        <span class="choice-title">Hán ngữ</span>
+        <span class="choice-desc">Từ vựng tiếng Trung · SM-2 + trọng số</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

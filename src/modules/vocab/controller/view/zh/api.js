@@ -1,7 +1,9 @@
 /**
- * API client cho Express backend.
- * Mọi hàm đều throw Error(message tiếng Việt) khi HTTP không OK.
+ * API client ZH — gọi backend riêng /api/zh/vocab.
+ * Mọi hàm throw Error(message tiếng Việt) khi HTTP không OK.
  */
+
+const API_BASE = '/api/zh/vocab';
 
 async function request(url, options = {}) {
   const res = await fetch(url, {
@@ -16,54 +18,54 @@ async function request(url, options = {}) {
   return payload;
 }
 
-/** GET /api/vocab -> { words, extraNotes, stats } */
+/** GET /api/zh/vocab -> { words, extraNotes, stats } */
 export function fetchVocab() {
-  return request('/api/vocab');
+  return request(API_BASE);
 }
 
 /**
- * GET /api/vocab/queue
+ * GET /api/zh/vocab/queue
  * @param {{ limit?: number, includeAhead?: boolean }} options
  * @returns {Promise<{queue: object[], stats: object, queued: number}>}
  */
 export function fetchStudyQueue({ limit = 50, includeAhead = false } = {}) {
   const params = new URLSearchParams({ limit: String(limit) });
   if (includeAhead) params.set('includeAhead', 'true');
-  return request(`/api/vocab/queue?${params.toString()}`);
+  return request(`${API_BASE}/queue?${params.toString()}`);
 }
 
-/** POST /api/vocab/:id/review -> { card, previews, stats } */
+/** POST /api/zh/vocab/:id/review -> { card, previews, stats, serverTime } */
 export function postReview(id, rating) {
-  return request(`/api/vocab/${encodeURIComponent(id)}/review`, {
+  return request(`${API_BASE}/${encodeURIComponent(id)}/review`, {
     method: 'POST',
     body: JSON.stringify({ rating })
   });
 }
 
-/** POST /api/vocab/reset -> { words, extraNotes, stats } */
+/** POST /api/zh/vocab/reset -> { words, extraNotes, stats } */
 export function resetProgress() {
-  return request('/api/vocab/reset', { method: 'POST' });
+  return request(`${API_BASE}/reset`, { method: 'POST' });
 }
 
 /**
- * POST /api/vocab/batch -> { added, addedCount, skippedDuplicates, stats }
+ * POST /api/zh/vocab/batch -> { added, addedCount, skippedDuplicates, stats }
  * @param {object[]} words
  * @param {{ duplicateStrategy?: 'skip' | 'allow' }} options
  */
 export function postVocabBatch(words, options = {}) {
-  return request('/api/vocab/batch', {
+  return request(`${API_BASE}/batch`, {
     method: 'POST',
     body: JSON.stringify({ words, ...options })
   });
 }
 
 /**
- * PATCH /api/vocab/batch -> { updated, updatedCount, skipped, stats }
+ * PATCH /api/zh/vocab/batch -> { updated, updatedCount, skipped, stats }
  * Cập nhật nội dung từ đã có theo id; server giữ nguyên srs/history.
  * @param {object[]} words
  */
 export function patchVocabBatch(words) {
-  return request('/api/vocab/batch', {
+  return request(`${API_BASE}/batch`, {
     method: 'PATCH',
     body: JSON.stringify({ words })
   });

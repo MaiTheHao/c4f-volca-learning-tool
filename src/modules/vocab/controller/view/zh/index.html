@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hán ngữ — Từ vựng tiếng Trung · SM-2 + trọng số</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <span class="badge">Hán ngữ · HSK</span>
+        <h1>Từ vựng tiếng Trung</h1>
+        <p class="subtitle" id="vocabSubtitle">Danh sách từ vựng Hán ngữ · ôn tập theo Anki SM-2 + trọng số ghi nhớ</p>
+      </div>
+      <div class="header-side">
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <button class="btn btn-add-vocab" id="openImportBtn" type="button">
+          <i data-lucide="plus"></i>
+          <span>Thêm từ mới</span>
+          <span class="queue-pill" id="queuePill" hidden>0</span>
+        </button>
+        <button class="btn btn-study" id="startStudyBtn" type="button">
+          <i data-lucide="target"></i>
+          <span>Bắt đầu ôn tập</span>
+          <span class="due-pill" id="duePill">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <i data-lucide="search" class="search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Tìm chữ Hán, pinyin (có dấu hoặc không dấu), nghĩa tiếng Việt hoặc ví dụ..." />
+      </div>
+
+      <div class="filter-group" id="posFilters" aria-label="Lọc theo loại từ"></div>
+
+      <label class="quality-filter">
+        <span class="sr-only">Lọc theo chất lượng dữ liệu</span>
+        <select id="qualityFilter" class="quality-select">
+          <option value="all">Chất lượng: Tất cả</option>
+          <option value="missing-example">Thiếu ví dụ</option>
+          <option value="missing-pinyin">Thiếu pinyin</option>
+          <option value="missing-sub">Thiếu ghi chú</option>
+          <option value="missing-any">Thiếu bất kỳ</option>
+        </select>
+      </label>
+
+      <button class="btn has-icon" id="copyVocabCsvBtn" type="button" disabled>
+        <i data-lucide="copy"></i>
+        <span>Copy CSV</span>
+      </button>
+
+      <button class="btn btn-toggle-meaning has-icon" id="toggleMeaningBtn" type="button" title="Làm mờ cột nghĩa để tự kiểm tra trí nhớ">
+        <i data-lucide="eye-off"></i>
+        Che nghĩa (Ôn tập)
+      </button>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="vocabTable">
+        <thead>
+          <tr>
+            <th class="col-id">#</th>
+            <th>Hán tự</th>
+            <th class="col-pinyin">Pinyin</th>
+            <th>Nghĩa</th>
+            <th>Ví dụ</th>
+            <th class="col-state">Trạng thái</th>
+            <th class="col-weight">
+              <button class="th-sort" id="weightSortBtn" type="button" title="Sắp xếp theo trọng số">
+                Trọng số <span class="sort-indicator" id="sortIndicator"><i data-lucide="arrow-down"></i></span>
+              </button>
+            </th>
+          </tr>
+        </thead>
+        <tbody id="vocabBody"></tbody>
+      </table>
+      <div id="emptyState" class="empty-state" hidden>
+        Không có từ vựng nào phù hợp với bộ lọc hiện tại.
+      </div>
+      <div id="loadingState" class="empty-state">Đang tải dữ liệu từ vựng…</div>
+    </div>
+  </div>
+
+  <!-- Study Mode: Flashcard Hán tự + 4 nút đánh giá kiểu Anki -->
+  <div class="study-overlay" id="studyOverlay" hidden>
+    <div class="study-panel" role="dialog" aria-modal="true" aria-labelledby="studyTitle">
+      <div class="study-topbar">
+        <div>
+          <span class="study-kicker" id="studyKicker">Ôn tập</span>
+          <h2 id="studyTitle">Spaced Repetition</h2>
+        </div>
+        <div class="study-topright">
+          <button class="btn btn-pinyin-toggle has-icon" id="toggleCardPinyinBtn" type="button" title="Ẩn/hiện pinyin trên thẻ">
+            <i data-lucide="eye-off"></i>
+            <span id="toggleCardPinyinLabel">Ẩn pinyin</span>
+          </button>
+          <span class="study-counter" id="studyCounter">0 / 0</span>
+          <button class="icon-btn" id="closeStudyBtn" type="button" aria-label="Đóng chế độ ôn tập"><i data-lucide="x"></i></button>
+        </div>
+      </div>
+
+      <div class="study-progress-track">
+        <div class="study-progress-bar" id="studyProgressBar"></div>
+      </div>
+
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard-inner" id="flashcardInner">
+          <section class="face face-front">
+            <div class="face-top">
+              <span class="state-badge" id="cardState"></span>
+              <span class="weight-chip" id="cardWeight"></span>
+            </div>
+            <div class="card-word hanzi" id="cardWord"></div>
+            <div class="card-pinyin pinyin" id="cardPinyin"></div>
+            <button class="speak-btn speak-btn-lg" id="cardSpeakBtn" type="button"><i data-lucide="volume-2"></i> Nghe phát âm</button>
+            <p class="face-hint">Bấm thẻ hoặc nhấn <kbd>Space</kbd> để xem đáp án</p>
+          </section>
+
+          <section class="face face-back">
+            <div class="back-block">
+              <span class="back-label">Nghĩa</span>
+              <p id="cardMeaning"></p>
+            </div>
+            <div class="back-block">
+              <span class="back-label">Ví dụ</span>
+              <p id="cardExample"></p>
+              <p class="back-pinyin pinyin" id="cardExamplePinyin" hidden></p>
+            </div>
+            <div class="back-block" id="cardFamilyBlock">
+              <span class="back-label">Ghi chú</span>
+              <p id="cardFamily"></p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="study-footer" id="studyFooter">
+        <button class="btn btn-reveal" id="revealBtn" type="button">
+          Hiện đáp án <kbd>Space</kbd>
+        </button>
+
+        <div class="rating-grid" id="ratingGrid" hidden>
+          <button class="rating-btn rating-again" data-rating="1" type="button">
+            <span class="rating-label">Quên</span>
+            <span class="rating-interval" data-interval="1">—</span>
+            <kbd>1</kbd>
+          </button>
+          <button class="rating-btn rating-hard" data-rating="2" type="button">
+            <span class="rating-label">Khó</span>
+            <span class="rating-interval" data-interval="2">—</span>
+            <kbd>2</kbd>
+          </button>
+          <button class="rating-btn rating-good" data-rating="3" type="button">
+            <span class="rating-label">Tốt</span>
+            <span class="rating-interval" data-interval="3">—</span>
+            <kbd>3</kbd>
+          </button>
+          <button class="rating-btn rating-easy" data-rating="4" type="button">
+            <span class="rating-label">Dễ</span>
+            <span class="rating-interval" data-interval="4">—</span>
+            <kbd>4</kbd>
+          </button>
+        </div>
+      </div>
+
+      <div class="study-empty" id="studyEmpty" hidden>
+        <p class="empty-icon"><i data-lucide="circle-check"></i></p>
+        <h3>Không còn thẻ đến hạn</h3>
+        <p id="studyEmptyText">Bạn đã hoàn thành hàng đợi hôm nay. Có thể ôn trước các thẻ sắp đến hạn hoặc đặt lại tiến độ.</p>
+        <div class="empty-actions">
+          <button class="btn" id="studyAheadBtn" type="button">Ôn trước thẻ sắp đến hạn</button>
+          <button class="btn btn-danger" id="resetProgressBtn" type="button">Đặt lại tiến độ</button>
+        </div>
+      </div>
+
+      <p class="study-hint">
+        Phím tắt: <kbd>Space</kbd> lật thẻ · <kbd>1</kbd>–<kbd>4</kbd> đánh giá · <kbd>Esc</kbd> đóng
+      </p>
+    </div>
+  </div>
+
+  <!-- Nhập từ vựng ZH: 3 kênh nhập -> 1 staging queue -> 1 nút SUBMIT -->
+  <div class="import-overlay" id="importOverlay" hidden>
+    <div class="import-panel" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+      <div class="import-topbar">
+        <div>
+          <span class="study-kicker" id="importKicker">Nhập từ vựng</span>
+          <h2 id="importTitle">Thêm từ tiếng Trung vào hệ thống</h2>
+        </div>
+        <button class="icon-btn" id="closeImportBtn" type="button" aria-label="Đóng hộp thoại nhập từ"><i data-lucide="x"></i></button>
+      </div>
+
+      <div class="import-tabs" id="importTabs" role="tablist" aria-label="Cách nhập từ vựng">
+        <button class="import-tab active" data-import-tab="form" type="button" role="tab" aria-selected="true">Nhập Form</button>
+        <button class="import-tab" data-import-tab="csv-file" type="button" role="tab" aria-selected="false">Nạp file CSV</button>
+        <button class="import-tab" data-import-tab="csv-paste" type="button" role="tab" aria-selected="false">Dán CSV</button>
+        <button class="import-tab" data-import-tab="csv-update" type="button" role="tab" aria-selected="false">Cập nhật CSV</button>
+        <button class="import-tab" data-import-tab="ai-prompts" type="button" role="tab" aria-selected="false">AI Prompts</button>
+      </div>
+
+      <section class="import-tabpanel" data-import-panel="form">
+        <form class="import-form-grid" id="vocabForm">
+          <label class="import-field">
+            <span>Hán tự <b>*</b></span>
+            <input id="formWord" class="hanzi" type="text" placeholder="学习" required autocomplete="off" />
+          </label>
+          <label class="import-field">
+            <span>Pinyin <b>*</b></span>
+            <input id="formPinyin" class="pinyin" type="text" placeholder="xuéxí" required autocomplete="off" />
+          </label>
+          <div class="import-field import-pos-field import-field-wide" role="group" aria-labelledby="formPosLabel">
+            <span id="formPosLabel">Loại từ <b>*</b></span>
+            <div class="pos-choices" id="formPosGroup"></div>
+          </div>
+          <label class="import-field">
+            <span>Nghĩa tiếng Việt <b>*</b></span>
+            <input id="formMeaning" type="text" placeholder="học tập" required autocomplete="off" />
+          </label>
+          <label class="import-field">
+            <span>Ghi chú</span>
+            <input id="formSub" type="text" placeholder="học; ôn tập" autocomplete="off" />
+          </label>
+          <label class="import-field import-field-wide">
+            <span>Ví dụ (câu tiếng Trung)</span>
+            <input id="formExample" class="hanzi" type="text" placeholder="我在学习中文。" autocomplete="off" />
+          </label>
+          <label class="import-field import-field-wide">
+            <span>Pinyin câu ví dụ</span>
+            <input id="formExamplePinyin" class="pinyin" type="text" placeholder="Wǒ zài xuéxí Zhōngwén." autocomplete="off" />
+          </label>
+          <div class="import-actions">
+            <button class="btn btn-primary has-icon" id="addFormToQueueBtn" type="submit"><i data-lucide="plus"></i> Thêm vào hàng đợi</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-file" hidden>
+        <input type="file" id="csvFileInput" accept=".csv,text/csv" hidden />
+        <div class="csv-dropzone" id="csvDropzone" role="button" tabindex="0" aria-label="Chọn hoặc kéo thả file CSV">
+          <span class="csv-dropzone-icon"><i data-lucide="file-text"></i></span>
+          <strong>Kéo thả file CSV vào đây</strong>
+          <span>hoặc bấm để chọn file (.csv, tối đa 500 từ mỗi lần gửi)</span>
+        </div>
+        <div class="import-actions">
+          <button class="btn has-icon" id="downloadSampleCsvBtn" type="button"><i data-lucide="download"></i> Tải CSV mẫu ZH</button>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-paste" hidden>
+        <textarea id="csvPasteInput" class="csv-paste-input" rows="9" spellcheck="false"
+          placeholder="word,pinyin,pos,meaning,example,examplePinyin,sub&#10;学习,xuéxí,verb,học tập,我在学习中文。,Wǒ zài xuéxí Zhōngwén.,học"></textarea>
+        <div class="import-actions">
+          <button class="btn btn-primary has-icon" id="parsePasteToQueueBtn" type="button"><i data-lucide="plus"></i> Nạp CSV vào hàng đợi</button>
+          <button class="btn" id="clearPasteBtn" type="button">Xoá nội dung</button>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="csv-update" hidden>
+        <p class="import-hint">
+          Dán CSV có cột <code>id</code> (copy từ bảng hoặc nút bút chì ở mỗi dòng).
+          Chỉ các trường nội dung được cập nhật; <b>SRS và lịch sử học được giữ nguyên</b>.
+          Ô <code>example</code>, <code>examplePinyin</code>, <code>sub</code> để trống nghĩa là xoá.
+          Header chuẩn: <code>id,word,pinyin,pos,meaning,example,examplePinyin,sub</code>.
+        </p>
+        <textarea id="csvUpdateInput" class="csv-paste-input" rows="9" spellcheck="false"
+          placeholder="id,word,pinyin,pos,meaning,example,examplePinyin,sub&#10;1,学习,xuéxí,verb,học tập,我在学习中文。,Wǒ zài xuéxí Zhōngwén.,học"></textarea>
+        <div class="import-actions">
+          <button class="btn btn-primary has-icon" id="previewUpdateBtn" type="button"><i data-lucide="search"></i> Kiểm tra &amp; xem thay đổi</button>
+          <button class="btn" id="clearUpdateBtn" type="button">Xoá nội dung</button>
+        </div>
+
+        <div class="update-preview" id="updatePreview" hidden>
+          <div class="queue-head">
+            <h3>Xem trước cập nhật</h3>
+            <div class="queue-summary" id="updateSummary"></div>
+            <button class="btn btn-primary has-icon" id="applyUpdateBtn" type="button" disabled><i data-lucide="check"></i> Áp dụng</button>
+          </div>
+          <div class="queue-table-wrapper">
+            <table class="queue-table update-table">
+              <thead>
+                <tr>
+                  <th class="queue-col-index">#</th>
+                  <th>ID</th>
+                  <th>Hán tự</th>
+                  <th>Trường thay đổi</th>
+                  <th>Trạng thái</th>
+                </tr>
+              </thead>
+              <tbody id="updateTableBody"></tbody>
+            </table>
+          </div>
+          <p class="queue-hint" id="updateHint"></p>
+        </div>
+      </section>
+
+      <section class="import-tabpanel" data-import-panel="ai-prompts" hidden>
+        <p class="import-hint">Copy một prompt, dán cùng dữ liệu của bạn vào AI, rồi đưa CSV nhận được vào tab <b>Dán CSV</b>, <b>Nạp file CSV</b> hoặc <b>Cập nhật CSV</b>.</p>
+        <div class="prompt-list" id="aiPromptsList"></div>
+      </section>
+
+      <section class="queue-section" id="queueSection">
+        <div class="queue-head">
+          <h3>Hàng đợi nhập <span class="queue-count" id="queueCount"></span></h3>
+          <div class="queue-summary" id="queueSummary"></div>
+          <button class="btn has-icon" id="copyQueueBtn" type="button" disabled><i data-lucide="copy"></i> Copy CSV</button>
+          <button class="btn" id="clearQueueBtn" type="button">Xoá hàng đợi</button>
+        </div>
+        <div class="queue-table-wrapper">
+          <table class="queue-table">
+            <thead>
+              <tr>
+                <th class="queue-col-index">#</th>
+                <th>Hán tự</th>
+                <th>Pinyin</th>
+                <th>POS</th>
+                <th>Nghĩa</th>
+                <th>Ví dụ</th>
+                <th>Pinyin ví dụ</th>
+                <th>Ghi chú</th>
+                <th>Nguồn</th>
+                <th>Trạng thái</th>
+                <th><span class="sr-only">Xoá</span></th>
+              </tr>
+            </thead>
+            <tbody id="queueTableBody"></tbody>
+          </table>
+        </div>
+        <div class="queue-footer">
+          <span class="queue-hint">Chỉ dòng hợp lệ và không trùng mới được gửi. Từ Hán tự đã có trong hệ thống sẽ bị bỏ qua để không ghi đè tiến độ SRS.</span>
+          <button class="btn btn-submit-queue has-icon" id="submitQueueBtn" type="button" disabled><i data-lucide="rocket"></i> SUBMIT toàn bộ vào hệ thống</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./vendor/lucide.min.js" defer></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
