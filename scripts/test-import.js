@@ -18,7 +18,7 @@ import {
   parseCsvText,
   parseUpdateCsvText,
   validateWordEntry
-} from '../shared/vocabImport.js';
+} from '../src/modules/vocab/dto/en/vocabImport.js';
 
 const checks = [];
 function check(name, fn) {

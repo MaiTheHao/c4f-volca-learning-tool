@@ -12,7 +12,7 @@ import {
   initVocabCard,
   previewNextIntervals,
   reviewCard
-} from '../shared/algorithm.js';
+} from '../src/shared/algorithm.js';
 
 const CONFIG = { enableFuzz: false, random: () => 0.5 };
 const MINUTE = 60_000;

@@ -5,7 +5,7 @@
  * Không đọc/ghi data/vocab.json.
  */
 import assert from 'node:assert/strict';
-import { applyUpdatePlan, buildUpdatePlan } from '../shared/vocabUpdate.js';
+import { applyUpdatePlan, buildUpdatePlan } from '../src/modules/vocab/dto/en/vocabUpdate.js';
 
 const checks = [];
 function check(name, fn) {
